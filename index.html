@@ -1,0 +1,1263 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VNxLinh VLR — Official Gaming Portal & Vũ Trụ Terra-Radia</title>
+  <meta name="description" content="Cổng thông tin chính thức của VNxLinh VLR: Video Highlight Valorant, Kênh YouTube Shorts, TikTok, Góc Setting, Bản đồ Chiến thuật và Vũ Trụ Điện Ảnh Terra-Radia.">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Rajdhani:wght@600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- SCROLL PROGRESS BAR (RED NEON) -->
+  <div id="scrollProgressBar" class="scroll-progress-bar"></div>
+
+  <!-- RADIANITE CANVAS PARTICLE SYSTEM (INTERACTIVE BACKGROUND) -->
+  <canvas id="radianiteCanvas" class="particle-canvas"></canvas>
+
+  <!-- Background Cyber Atmosphere -->
+  <div class="bg-grid"></div>
+  <div class="glow-orb orb-1"></div>
+  <div class="glow-orb orb-2"></div>
+  <div class="glow-orb orb-3"></div>
+
+  <!-- FLOATING NAVBAR -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo" id="navLogo" title="Click 5 lần để kích hoạt Radianite Overload!">
+        <span class="logo-box">VLR</span>
+        <span class="logo-name">VNxLinh <span class="red-text">VLR</span></span>
+        <span class="logo-easter-badge" id="easterEggBadge">500%</span>
+      </a>
+
+      <nav class="nav-menu">
+        <a href="#channels" class="nav-link">Kênh & Facebook</a>
+        <a href="#highlights" class="nav-link">Highlight Clips</a>
+        <a href="#schedule" class="nav-link">Lịch Ra Clip</a>
+        <a href="#settings" class="nav-link">Setting & Aim Game</a>
+        <a href="#faq" class="nav-link">FAQ</a>
+        <a href="#contact" class="nav-link">Ủng Hộ & Booking</a>
+        <a href="#terraradia-hub" class="nav-link nav-btn-movie">🎬 Vũ Trụ Terra-Radia</a>
+</nav>
+    </div>
+  </header>
+
+  <div class="page-wrapper">
+
+    <section id="hero" class="hero-section">
+      <div class="hero-badge-live">
+        <span class="live-pulse"></span>
+        <span>CREATOR & VALORANT CINEMATIC DIRECTOR</span>
+      </div>
+
+      <h1 class="hero-title glitch-hover" data-glitch="VNXLINH VLR">
+        TỔNG HÀNH DINH <br>
+        <span class="gradient-title glitch-text" id="heroGlitchTitle">VNXLINH VLR</span>
+      </h1>
+
+      <p class="hero-desc" id="heroDesc">
+        <!-- Text typed out by script.js typewriter effect -->
+        Nơi hội tụ những pha xử lý One-Tap thót tim, meme outplay tấu hài cùng đồng đội và dự án phim điện ảnh độc quyền Terra-Radia được kiến tạo cùng liên minh Multi-AI (Claude • Gemini • Antigravity).
+      </p>
+
+            <div class="hero-actions">
+        <a href="https://youtube.com/@vnxlinhvlr" target="_blank" rel="noopener" class="btn-primary">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          YouTube Channel
+        </a>
+        <a href="https://tiktok.com/@vnxlinhvlr" target="_blank" rel="noopener" class="btn-secondary">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64c.298-.002.595.042.88.13V9.4a6.33 6.33 0 0 0-1-.08A6.34 6.34 0 0 0 3 15.66a6.34 6.34 0 0 0 10.82 4.47V10.8a8.28 8.28 0 0 0 4.82 1.54V8.89a4.84 4.84 0 0 1 .95-.2z"/></svg>
+          TikTok Gaming
+        </a>
+        <a href="https://facebook.com/vnxlinhvlr" target="_blank" rel="noopener" class="btn-fb">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          Facebook Page
+        </a>
+        <a href="#terraradia-hub" class="btn-movie-jump">
+          <span>🎬 Khám Phá Vũ Trụ Terra-Radia ↓</span>
+        </a>
+      </div>
+
+      <!-- Quick Metrics Ribbon -->
+      <div class="metrics-ribbon">
+        <div class="m-card tilt-card">
+          <span class="m-num">IMMORTAL</span>
+          <span class="m-txt">Peak Rank Valorant</span>
+        </div>
+        <div class="m-card tilt-card">
+          <span class="m-num">TERRA-RADIA</span>
+          <span class="m-txt">Vũ Trụ Điện Ảnh 8 Hồi</span>
+        </div>
+        <div class="m-card tilt-card">
+          <span class="m-num">MULTI-AI</span>
+          <span class="m-txt">Claude • Gemini • Antigravity</span>
+        </div>
+        <div class="m-card tilt-card">
+          <span class="m-num">DAILY</span>
+          <span class="m-txt">Shorts & Clips Outplay</span>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- 2. SECTION: CÁC KÊNH TRUYỀN THÔNG & FACEBOOK -->
+    <section id="channels" class="content-section reveal-section">
+      <div class="section-head">
+        <span class="sec-subtitle">// HỆ SINH THÁI MẠNG XÃ HỘI CHÍNH THỨC</span>
+        <h2 class="sec-title">KÊNH TRUYỀN THÔNG & CỘNG ĐỒNG</h2>
+        <p class="sec-desc">Theo dõi toàn bộ các kênh chính thức của VNxLinh VLR để cập nhật video highlight, thông báo công chiếu phim và giao lưu cùng anh em game thủ.</p>
+      </div>
+
+      <div class="channels-grid">
+        
+        <!-- 1. YouTube Card -->
+        <a href="https://youtube.com/@vnxlinhvlr" target="_blank" rel="noopener" class="chan-card yt-border tilt-card">
+          <div class="chan-icon-wrap yt-bg">
+            <svg viewBox="0 0 24 24" width="32" height="32" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          </div>
+          <div class="chan-body">
+            <div class="chan-tag">YOUTUBE CHÍNH THỨC</div>
+            <h3>VNxLinh VLR</h3>
+            <p>Trụ sở chính phát sóng Highlight One-Tap 4K, Phim Điện Ảnh Terra-Radia và phân tích lineup độc quyền.</p>
+          </div>
+          <div class="chan-footer">
+            <span class="btn-chan-action">Khám Phá Kênh →</span>
+          </div>
+        </a>
+
+        <!-- 2. TikTok Card -->
+        <a href="https://tiktok.com/@vnxlinhvlr" target="_blank" rel="noopener" class="chan-card tt-border tilt-card">
+          <div class="chan-icon-wrap tt-bg">
+            <svg viewBox="0 0 24 24" width="32" height="32" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64c.298-.002.595.042.88.13V9.4a6.33 6.33 0 0 0-1-.08A6.34 6.34 0 0 0 3 15.66a6.34 6.34 0 0 0 10.82 4.47V10.8a8.28 8.28 0 0 0 4.82 1.54V8.89a4.84 4.84 0 0 1 .95-.2z"/></svg>
+          </div>
+          <div class="chan-body">
+            <div class="chan-tag">TIKTOK GAMING VIRAL</div>
+            <h3>@vnxlinhvlr</h3>
+            <p>Video ngắn thịnh hành mỗi ngày: Những pha clutch thót tim, meme tấu hài cùng đồng đội và mẹo game.</p>
+          </div>
+          <div class="chan-footer">
+            <span class="btn-chan-action">Xem TikTok →</span>
+          </div>
+        </a>
+
+        <!-- 3. Facebook Fanpage Card -->
+        <a href="https://facebook.com/vnxlinhvlr" target="_blank" rel="noopener" class="chan-card fb-border tilt-card">
+          <div class="chan-icon-wrap fb-bg">
+            <svg viewBox="0 0 24 24" width="32" height="32" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          </div>
+          <div class="chan-body">
+            <div class="chan-tag">FACEBOOK FANPAGE CHÍNH THỨC</div>
+            <h3>VNxLinh VLR Page</h3>
+            <p>Nơi đăng tải tin tức mới nhất, hình ảnh hậu trường dựng phim, meme độc quyền và tương tác trực tiếp cùng Linh.</p>
+          </div>
+          <div class="chan-footer">
+            <span class="btn-chan-action">Ghé Thăm Fanpage →</span>
+          </div>
+        </a>
+
+        <!-- 4. Discord Community Card -->
+        <div class="chan-card dc-border tilt-card" onclick="showToast('💬 Discord cộng đồng chuẩn bị mở công khai!');">
+          <div class="chan-icon-wrap dc-bg">
+            <svg viewBox="0 0 24 24" width="32" height="32" fill="currentColor"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994.021-.041.001-.09-.041-.106a13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.929 1.793 8.18 1.793 12.061 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.894.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg>
+          </div>
+          <div class="chan-body">
+            <div class="chan-tag">CỘNG ĐỒNG GAMING</div>
+            <h3>Discord Lounge</h3>
+            <p>Trạm giao lưu đàm đạo chiến thuật, tìm kiếm squad leo rank uy tín và nhận role độc quyền của kênh.</p>
+          </div>
+          <div class="chan-footer">
+            <span class="btn-chan-action">Tham Gia Lounge →</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+<section id="highlights" class="content-section reveal-section">
+      <div class="section-head">
+        <span class="sec-subtitle">// THƯ VIỆN VIDEO MỚI NHẤT</span>
+        <h2 class="sec-title">CLIPS & SHORTS NỔI BẬT</h2>
+        <p class="sec-desc">Các pha bắn cháy máy, lineup chuẩn góc và những tình huống tấu hài cùng anh em.</p>
+      </div>
+
+      <div class="video-grid">
+        
+        <div class="video-card tilt-card">
+          <div class="v-thumb thumb-clutch">
+            <span class="v-tag">1v4 CLUTCH</span>
+            <div class="v-play-btn">▶</div>
+          </div>
+          <div class="v-meta">
+            <h4>Jett Vandal One-Tap Lật Kèo Cửa B Bind</h4>
+            <p>15 giây gỡ bom, đối đầu 4 tay súng Immortal và pha xử lý lạnh tanh.</p>
+            <div class="v-tags">
+              <span>#valorant</span>
+              <span>#clutch</span>
+              <span>#highlight</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="video-card tilt-card">
+          <div class="v-thumb thumb-meme">
+            <span class="v-tag meme-tag">TROLL MEME</span>
+            <div class="v-play-btn">▶</div>
+          </div>
+          <div class="v-meta">
+            <h4>Khoảnh Khắc Đồng Đội Báo Hại Ở Cửa Haven</h4>
+            <p>Tưởng ném flash che chắn, ai ngờ chói mù mắt cả đội và tiếng "wait a minute" vang lên.</p>
+            <div class="v-tags">
+              <span>#meme</span>
+              <span>#troll</span>
+              <span>#funny</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="video-card tilt-card">
+          <div class="v-thumb thumb-lineup">
+            <span class="v-tag lineup-tag">GÓC LINEUP DỊ</span>
+            <div class="v-play-btn">▶</div>
+          </div>
+          <div class="v-meta">
+            <h4>Cypher Trapwire & Camera Xuyên Tường Ascent</h4>
+            <p>Bẫy vô hình chặn đứng hoàn toàn đợt rush nhanh Site A của địch.</p>
+            <div class="v-tags">
+              <span>#cypher</span>
+              <span>#lineup</span>
+              <span>#ascent</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- SECTION: LỊCH PHÁT HÀNH CLIP & CÔNG CHIẾU -->
+    <section id="schedule" class="content-section reveal-section">
+      <div class="section-head">
+        <span class="sec-subtitle">// KHUNG GIỜ LÊN SÓNG ĐỊNH KỲ</span>
+        <h2 class="sec-title">LỊCH PHÁT SÓNG & LÊN CLIP</h2>
+        <p class="sec-desc">Lưu lại các khung giờ vàng hàng ngày để không bỏ lỡ video ngắn outplay và lịch công chiếu các tập phim mới nhất của kênh.</p>
+      </div>
+
+      <div class="schedule-grid">
+        
+        <div class="sched-card tilt-card">
+          <div class="sched-time-badge">11:45 TRƯA</div>
+          <div class="sched-tag">TIKTOK & SHORTS</div>
+          <h4>Clip Meme & Góc Lineup Dị</h4>
+          <p>Video ngắn giải trí giờ nghỉ trưa: Những pha tấu hài bất ngờ và góc kê camera/trapwire siêu dị.</p>
+          <div class="sched-status"><span class="pulse-mini green"></span> ĐỀU ĐẶN MỖI NGÀY</div>
+        </div>
+
+        <div class="sched-card sched-featured tilt-card">
+          <div class="sched-time-badge red-badge">17:15 CHIỀU</div>
+          <div class="sched-tag">HIGHLIGHT OUTPLAY</div>
+          <h4>Pha Xử Lý Clutch 1vX</h4>
+          <p>Tuyển tập những pha đấu súng căng thẳng nhất trong ngày sau giờ leo rank căng thẳng.</p>
+          <div class="sched-status"><span class="pulse-mini red"></span> KHUNG GIỜ NÓNG NHẤT</div>
+        </div>
+
+        <div class="sched-card tilt-card">
+          <div class="sched-time-badge gold-badge">21:00 TỐI</div>
+          <div class="sched-tag">YOUTUBE 4K & TERRA-RADIA</div>
+          <h4>Series Dài Tập & Công Chiếu Phim</h4>
+          <p>Khung giờ công chiếu các tập phim chính thức của Vũ trụ Điện ảnh Valorant: Terra-Radia.</p>
+          <div class="sched-status"><span class="pulse-mini gold"></span> CHUẨN BỊ TẬP 3</div>
+        </div>
+
+      </div>
+    </section>
+
+
+<section id="settings" class="content-section reveal-section">
+      <div class="section-head">
+        <span class="sec-subtitle">// THÔNG SỐ THI ĐẤU</span>
+        <h2 class="sec-title">GÓC GEAR & CÀI ĐẶT VALORANT</h2>
+        <p class="sec-desc">Toàn bộ thông số chuột, độ nhạy và tâm súng thi đấu chính thức của VNxLinh VLR.</p>
+      </div>
+
+      <div class="settings-dashboard">
+        
+        <div class="gear-card tilt-card">
+          <div class="gear-label">CHUỘT & ĐỘ NHẠY</div>
+          <div class="gear-val">800 DPI</div>
+          <div class="gear-sub">In-game Sens: 0.35 • eDPI: 280</div>
+        </div>
+
+        <div class="gear-card tilt-card">
+          <div class="gear-label">MÀN HÌNH & TẦN SỐ QUÉT</div>
+          <div class="gear-val">1920 × 1080</div>
+          <div class="gear-sub">Tỉ lệ 16:9 • Tần số quét 240Hz</div>
+        </div>
+
+        <div class="gear-card tilt-card">
+          <div class="gear-label">VŨ KHÍ TỦ</div>
+          <div class="gear-val">VANDAL & AWP</div>
+          <div class="gear-sub">Phong cách One-Tap & Flick thọc sâu</div>
+        </div>
+
+      </div>
+
+      <!-- Crosshair Code Copy Box -->
+      <div class="crosshair-box tilt-card">
+        <div class="ch-info">
+          <span class="ch-badge">MÃ TÂM SÚNG CHÍNH THỨC</span>
+          <div class="ch-code" id="chCode">0;P;c;7;o;1;d;1;0b;0;1b;0</div>
+        </div>
+        <button class="btn-copy-ch" onclick="copyCrosshair()">
+          📋 Sao Chép Mã Tâm
+        </button>
+      </div>
+    </section>
+
+
+    <!-- SECTION: INTERACTIVE CROSSHAIR & MINI AIM TRAINER -->
+    <section class="crosshair-demo-section reveal-section">
+      <div class="ch-demo-content">
+        <div class="ch-visual">
+          <div class="ch-canvas" id="crosshairCanvas">
+            <div class="ch-line ch-h"></div>
+            <div class="ch-line ch-v"></div>
+            <div class="ch-dot"></div>
+            <!-- Dynamic Aim Targets spawn here -->
+            <div id="aimTargetBox" class="aim-target-box"></div>
+            <div class="ch-kill-feed" id="killFeed"></div>
+            <div id="aimScoreBoard" class="aim-scoreboard">SCORE: <span id="aimScoreVal">0</span> | ACCURACY: <span id="aimAccVal">100%</span></div>
+          </div>
+          <div class="ch-controls-bar">
+            <button class="btn-aim-mode" id="btnAimTrainer" onclick="toggleAimTrainer()">🎯 Bật Mini Aim Trainer (10s Challenge)</button>
+            <p class="ch-hint">Bấm chuột trái vào mục tiêu tròn đỏ xuất hiện ngẫu nhiên để luyện phản xạ!</p>
+          </div>
+        </div>
+        <div class="ch-detail">
+          <span class="sec-subtitle">// TÂM NGẮM & THỬ TAY AIM</span>
+          <h2 class="sec-title" style="font-size:28px;">THỬ TÂM SÚNG<br>& LUYỆN AIM TRỰC TIẾP</h2>
+          <p class="sec-desc">Trải nghiệm tâm ngắm Valorant chính thức của VNxLinh VLR tối ưu độ chuẩn xác khi tap và burst. Bấm nút thử Aim Trainer bên trái để tính điểm phản xạ!</p>
+          <div class="ch-code-row">
+            <span class="ch-badge-s">CROSSHAIR CODE</span>
+            <code class="ch-code-s" id="chCode2">0;P;c;7;o;1;d;1;0b;0;1b;0</code>
+            <button class="btn-copy-ch-s" onclick="copyCrosshair()">📋 Sao Chép Mã Tâm</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+    <!-- SECTION: CYPHER INTEL TERMINAL (TƯƠNG TÁC TÌNH BÁO) -->
+    <section class="content-section reveal-section">
+      <div class="section-head">
+        <span class="sec-subtitle">// HỆ THỐNG TRÍCH XUẤT DỮ LIỆU</span>
+        <h2 class="sec-title">TRẠM TÌNH BÁO CYPHER INTERACTIVE</h2>
+        <p class="sec-desc">Bấm vào các câu hỏi mật bên dưới để Cypher giải mã dữ liệu nội bộ về kênh và dự án Terra-Radia.</p>
+      </div>
+
+      <div class="intel-terminal-box tilt-card">
+        <div class="intel-topbar">
+          <span class="intel-status-dot"></span>
+          <span>CYPHER SURVEILLANCE FEED • HAVEN RADAR DECRYPTION</span>
+        </div>
+        <div class="intel-queries-row">
+          <button class="btn-intel-q" onclick="askCypher('rank')">🔍 Xem Rank & Tướng Tủ</button>
+          <button class="btn-intel-q" onclick="askCypher('fb')">🌐 Kênh Facebook là gì?</button>
+          <button class="btn-intel-q" onclick="askCypher('tap3')">⚡ Tiến Độ Tập 3 Tartarus</button>
+          <button class="btn-intel-q" onclick="askCypher('ai')">🤖 3 AI phối hợp thế nào?</button>
+        </div>
+        <div class="intel-display-screen" id="cypherDisplay">
+          <span class="intel-prompt">&gt; CYPHER:</span> Đang chờ lệnh truy vấn từ người xem... Hãy chọn một mục tình báo ở trên.
+        </div>
+      </div>
+    </section>
+
+
+<section id="achievements" class="content-section reveal-section">
+      <div class="section-head">
+        <span class="sec-subtitle">// BẢNG VINH DANH HUY HIỆU</span>
+        <h2 class="sec-title">ACHIEVEMENT BADGES</h2>
+        <p class="sec-desc">Hệ thống thành tựu chiến đấu và đạo diễn điện ảnh được vinh danh trên hành trình của VNxLinh VLR.</p>
+      </div>
+
+      <div class="badges-grid">
+        <div class="badge-card locked-badge tilt-card" data-badge="onetap">
+          <div class="badge-icon-wrap">
+            <span class="badge-icon">🎯</span>
+            <span class="badge-lock-tag">LOCKED</span>
+          </div>
+          <h4>One Tap God</h4>
+          <p>Đạt 1,000 pha Headshot Vandal sắc lẹm không độ trễ trong các trận rank căng thẳng.</p>
+          <div class="badge-status-line"><span>Mở khóa: Đã đạt</span></div>
+        </div>
+
+        <div class="badge-card locked-badge tilt-card" data-badge="ace">
+          <div class="badge-icon-wrap">
+            <span class="badge-icon">🔥</span>
+            <span class="badge-lock-tag">LOCKED</span>
+          </div>
+          <h4>Ace Machine</h4>
+          <p>Quét sạch 5 mạng đối phương trong vòng 15 giây trong 50 hiệp đấu Immortal.</p>
+          <div class="badge-status-line"><span>Mở khóa: Đã đạt</span></div>
+        </div>
+
+        <div class="badge-card locked-badge tilt-card" data-badge="clutch">
+          <div class="badge-icon-wrap">
+            <span class="badge-icon">🛡️</span>
+            <span class="badge-lock-tag">LOCKED</span>
+          </div>
+          <h4>Clutch King</h4>
+          <p>Chiến thắng 100 hiệp đấu 1vX nghẹt thở khi thanh Spike chỉ còn tính bằng giây.</p>
+          <div class="badge-status-line"><span>Mở khóa: Đã đạt</span></div>
+        </div>
+
+        <div class="badge-card locked-badge tilt-card" data-badge="shadow">
+          <div class="badge-icon-wrap">
+            <span class="badge-icon">💀</span>
+            <span class="badge-lock-tag">LOCKED</span>
+          </div>
+          <h4>Shadow Walker</h4>
+          <p>500 mạng hạ gục kẻ thù sau khi Shrouded Step luồn lách phía sau lưng phòng thủ.</p>
+          <div class="badge-status-line"><span>Mở khóa: Đã đạt</span></div>
+        </div>
+
+        <div class="badge-card locked-badge tilt-card" data-badge="director">
+          <div class="badge-icon-wrap">
+            <span class="badge-icon">🎬</span>
+            <span class="badge-lock-tag">LOCKED</span>
+          </div>
+          <h4>Film Director</h4>
+          <p>Kiến tạo trọn vẹn vũ trụ điện ảnh Terra-Radia với 8 Hồi và 137 tiểu sự kiện chuẩn ARRI 4K.</p>
+          <div class="badge-status-line"><span>Mở khóa: Đã đạt</span></div>
+        </div>
+
+        <div class="badge-card locked-badge tilt-card" data-badge="commander">
+          <div class="badge-icon-wrap">
+            <span class="badge-icon">🤖</span>
+            <span class="badge-lock-tag">LOCKED</span>
+          </div>
+          <h4>AI Commander</h4>
+          <p>Điều phối thành công liên minh 3 AI (Claude • Gemini • Antigravity) sản xuất trơn tru.</p>
+          <div class="badge-status-line"><span>Mở khóa: Đã đạt</span></div>
+        </div>
+      </div>
+    </section>
+
+<section id="contact" class="content-section reveal-section">
+      <div class="section-head">
+        <span class="sec-subtitle">// ĐỒNG HÀNH & KẾT NỐI</span>
+        <h2 class="sec-title">ỦNG HỘ CREATOR & HỢP TÁC</h2>
+        <p class="sec-desc">Đồng hành cùng VNxLinh VLR phát triển các series video mới và dự án điện ảnh Terra-Radia.</p>
+      </div>
+
+      <div class="support-contact-grid">
+        
+        <!-- Streamlabs Card -->
+        <div class="support-card tilt-card">
+          <div class="sc-badge">DONATE AN TOÀN</div>
+          <h3>Cổng Ủng Hộ Streamlabs</h3>
+          <p>Hỗ trợ kênh duy trì năng lực render GPU ARRI 4K. Tự động hiển thị lời nhắn trên màn hình video và stream.</p>
+          <a href="https://streamlabs.com/vnxlinhvlr/tip" target="_blank" rel="noopener" class="btn-donate-action">
+            Mở Trang Streamlabs Donate →
+          </a>
+        </div>
+
+        <!-- Booking Email Card -->
+        <div class="support-card tilt-card" onclick="copyEmail()">
+          <div class="sc-badge booking-badge">HỢP TÁC & BOOKING</div>
+          <h3>Hợp Tác Quảng Cáo / Dự Án</h3>
+          <p>Mọi lời mời hợp tác truyền thông, tài trợ gaming gear hoặc dự án sáng tạo AI vui lòng liên hệ trực tiếp:</p>
+          <div class="email-copy-display">
+            <span id="contactMail">contact.vnxlinhvlr@gmail.com</span>
+            <span class="copy-tag">📋 Copy</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+<section id="faq" class="content-section reveal-section">
+      <div class="section-head">
+        <span class="sec-subtitle">// GIẢI ĐÁP THẮC MẮC PHỔ BIẾN</span>
+        <h2 class="sec-title">CÂU HỎI THƯỜNG GẶP (FAQ)</h2>
+        <p class="sec-desc">Mọi điều bạn muốn biết về Creator VNxLinh VLR, Vũ trụ Terra-Radia và hợp tác truyền thông.</p>
+      </div>
+
+      <div class="faq-container">
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span>VNxLinh VLR là ai?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>VNxLinh VLR là Creator & Đạo diễn hình ảnh đứng sau kênh YouTube và TikTok VNxLinh VLR, tập trung vào những pha highlight One-Tap nghẹt thở, những khoảnh khắc tấu hài cùng đồng đội và dự án phim điện ảnh độc quyền <strong>Terra-Radia</strong>.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span>Vũ Trụ Điện Ảnh Terra-Radia là gì?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p><strong>Terra-Radia</strong> là dự án vũ trụ điện ảnh Valorant độc quyền gồm 8 Hồi, 32 Đại sự kiện và 137 Tiểu tiết. Tác phẩm kể về hành trình của các đặc vụ Omen, Cypher, Breach khám phá thảm họa Radianite và bí mật sau ngục tối Tartarus, được xây dựng theo chuẩn cinematic ARRI 4K.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span>Làm sao để ủng hộ và theo dõi kênh?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Bạn có thể ủng hộ trực tiếp thông qua cổng donate Streamlabs an toàn tại <a href="https://streamlabs.com/vnxlinhvlr/tip" target="_blank" rel="noopener" class="inline-link">streamlabs.com/vnxlinhvlr/tip</a>, subscribe kênh YouTube <strong>@vnxlinhvlr</strong>, follow TikTok <strong>@vnxlinhvlr</strong> hoặc chia sẻ video tới bạn bè!</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span>Dùng AI nào để sản xuất phim Terra-Radia?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Dự án sử dụng mô hình Liên Minh Multi-AI độc đáo: <strong>Claude</strong> đảm nhiệm kịch bản văn học và diễn biến phân cảnh; <strong>Antigravity</strong> điều phối dữ liệu, quản lý Model Sheet và logic sản xuất; <strong>Gemini</strong> render khung hình điện ảnh ARRI 4K và hiệu ứng ánh sáng Radianite; hậu kỳ hoàn tất trên <strong>CapCut</strong>.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span>Kênh có nhận booking hợp tác quảng cáo không?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Kênh luôn sẵn sàng hợp tác với các nhãn hàng gaming gear, màn hình, giải đấu esports hoặc các dự án công nghệ sáng tạo AI. Vui lòng gửi email trực tiếp về: <a href="mailto:contact.vnxlinhvlr@gmail.com" class="inline-link">contact.vnxlinhvlr@gmail.com</a>.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span>Khi nào Tập 3 Terra-Radia chính thức ra mắt?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Tập 3 mang tên <em>"Ngục Tối Tartarus & Ga Metro 04"</em> hiện đã hoàn thành khâu kịch bản và đang trong giai đoạn render các cú máy cao trào (cảnh Breach điều khiển tàu bọc thép đón Omen và Cypher). Video sẽ được công chiếu sớm nhất trên YouTube Shorts và bản đầy đủ trên kênh!</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ========================================================
+         CẦU LIÊN KẾT: TỪ KÊNH GAMING SANG DỰ ÁN PHIM ĐIỆN ẢNH
+         ======================================================== -->
+    <div id="terraradia-hub" class="universe-divider-bridge reveal-section">
+      <div class="bridge-glow-line"></div>
+      <div class="bridge-content tilt-card">
+        <div class="bridge-tag">DỰ ÁN ĐIỆN ẢNH ĐỘC QUYỀN CỦA KÊNH</div>
+        <h2 class="bridge-heading">BƯỚC VÀO VŨ TRỤ VALORANT: <span class="red-text">TERRA-RADIA</span></h2>
+        <p class="bridge-text">
+          Được sáng tạo và chỉ huy độc quyền bởi <strong>VNxLinh VLR</strong> cùng liên minh <strong>Multi-AI (Claude • Gemini • Antigravity)</strong>. 
+          Một biên niên sử hành động gồm 8 Hồi, 32 Sự Kiện và 137 Tiểu Tiết xoay quanh cuộc chiến giành giật Hạt Nhân Radianite tại ngục tối Tartarus.
+        </p>
+        <div class="bridge-links-row">
+          <a href="#terraradia" class="btn-bridge-primary">🛡️ Xem Hồ Sơ Agent Omen, Cypher, Breach</a>
+          <a href="#battlefield" class="btn-bridge-secondary">🗺️ Khám Phá Bản Đồ Radar Chiến Địa</a>
+          <a href="#bts-pipeline" class="btn-bridge-secondary">🤖 Hậu Trường Sản Xuất Multi-AI</a>
+        </div>
+      </div>
+    </div>
+
+
+<section class="quote-break reveal-section">
+      <div class="quote-deco-line"></div>
+      <blockquote class="cinematic-quote">
+        "Trong bóng tối, kẻ biết chờ đợi sẽ là người bóp cò cuối cùng."
+      </blockquote>
+      <cite class="quote-author">— OMEN, Terra-Radia Mùa 1</cite>
+      <div class="quote-deco-line"></div>
+    </section>
+
+
+    <!-- SECTION: KHUNG CHIẾU PHIM ĐIỆN ẢNH TERRA-RADIA -->
+    <section id="episodes" class="content-section reveal-section">
+      <div class="section-head">
+        <span class="sec-subtitle">// DỰ ÁN ĐIỆN ẢNH DÀI TẬP</span>
+        <h2 class="sec-title">CÔNG CHIẾU VŨ TRỤ ĐIỆN ẢNH: <span class="red-text">TERRA-RADIA</span></h2>
+        <p class="sec-desc">Mùa 1: Bóng Ma Của 7 Quả Spike (8 Hồi • 32 Trung Sự Kiện • 137 Tiểu Sự Kiện). Được sản xuất 100% bằng quy trình Multi-AI Pipeline độc quyền.</p>
+      </div>
+
+      <div class="episodes-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px; margin-bottom: 36px;">
+        
+        <!-- TẬP 1 -->
+        <div class="episode-card tilt-card" style="background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 14px; overflow: hidden; display: flex; flex-direction: column;">
+          <div style="position: relative; aspect-ratio: 16/9; overflow: hidden; background: #000;">
+            <img src="assets/Chuong_01_Storyboard_26_Shots.jpg" alt="Tập 1 Storyboard" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.85; transition: transform 0.4s ease;">
+            <div style="position: absolute; top: 12px; left: 12px; background: rgba(0, 230, 118, 0.2); color: #00e676; border: 1px solid #00e676; padding: 4px 10px; border-radius: 6px; font-size: 11px; font-weight: 800;">ĐÃ HOÀN THÀNH 100%</div>
+            <div style="position: absolute; bottom: 12px; right: 12px; background: rgba(0,0,0,0.75); padding: 4px 8px; border-radius: 4px; font-size: 12px; font-weight: 700; color: #fff;">26 SHOTS • 4K</div>
+          </div>
+          <div style="padding: 20px; flex: 1; display: flex; flex-direction: column; justify-content: space-between;">
+            <div>
+              <div style="font-size: 12px; color: var(--accent-cyan); font-weight: 700; margin-bottom: 6px;">TẬP 01 • SỰ KIỆN KHỞI NGUYÊN</div>
+              <h3 style="font-size: 18px; margin-bottom: 10px; color: #fff;">Bóng Ma Của Bảy Quả Spike</h3>
+              <p style="font-size: 13px; color: var(--text-sub); line-height: 1.6; margin-bottom: 16px;">Vụ nổ Radianite đầu tiên xé toạc ranh giới thực tại. Omen thức tỉnh giữa đống đổ nát của hoang mạc Bind và cuộc chạm trán định mệnh với biệt đội Valorant Protocol.</p>
+            </div>
+            <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+              <span style="background: rgba(255, 70, 85, 0.1); color: var(--accent-red); border: 1px solid rgba(255, 70, 85, 0.25); padding: 6px 14px; border-radius: 6px; font-size: 12px; font-weight: 700; display: inline-flex; align-items: center; gap: 6px;">🎬 MasterCut MP4</span>
+              <span style="background: rgba(0, 242, 254, 0.1); color: var(--accent-cyan); border: 1px solid rgba(0, 242, 254, 0.25); padding: 6px 14px; border-radius: 6px; font-size: 12px; font-weight: 700; display: inline-flex; align-items: center; gap: 6px;">📖 26 Khung Storyboard</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- TẬP 2 -->
+        <div class="episode-card tilt-card" style="background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 14px; overflow: hidden; display: flex; flex-direction: column;">
+          <div style="position: relative; aspect-ratio: 16/9; overflow: hidden; background: #000;">
+            <img src="assets/Phim_Dien_Anh_Valorant_Tap_2_Storyboard.jpg" alt="Tập 2 Storyboard" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.85; transition: transform 0.4s ease;">
+            <div style="position: absolute; top: 12px; left: 12px; background: rgba(0, 230, 118, 0.2); color: #00e676; border: 1px solid #00e676; padding: 4px 10px; border-radius: 6px; font-size: 11px; font-weight: 800;">ĐÃ HOÀN THÀNH 100%</div>
+            <div style="position: absolute; bottom: 12px; right: 12px; background: rgba(0,0,0,0.75); padding: 4px 8px; border-radius: 4px; font-size: 12px; font-weight: 700; color: #fff;">228.6s (3p48s) • 24 SHOTS</div>
+          </div>
+          <div style="padding: 20px; flex: 1; display: flex; flex-direction: column; justify-content: space-between;">
+            <div>
+              <div style="font-size: 12px; color: var(--accent-yellow); font-weight: 700; margin-bottom: 6px;">TẬP 02 • ĐẠI THẢM HỌA K-PRIME</div>
+              <h3 style="font-size: 18px; margin-bottom: 10px; color: #fff;">Mặt Biển Rỗng & Sóng Thần 10.000 Mét</h3>
+              <p style="font-size: 13px; color: var(--text-sub); line-height: 1.6; margin-bottom: 16px;">Vết rách không gian tại Canopy Sanctuary khiến đại dương sụt lún, bức tường nước vạn mét đổ ập vào pháo đài ngầm. Cảnh tượng hoành tráng tái hiện sự áp đảo của năng lượng Radianite.</p>
+            </div>
+            <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+              <a href="truyen_tranh_tap_02.html" target="_blank" style="text-decoration: none; background: rgba(255, 230, 0, 0.15); color: var(--accent-yellow); border: 1px solid var(--accent-yellow); padding: 6px 14px; border-radius: 6px; font-size: 12px; font-weight: 700; display: inline-flex; align-items: center; gap: 6px; transition: 0.2s;">📖 Đọc Truyện Tranh Web →</a>
+              <span style="background: rgba(0, 242, 254, 0.1); color: var(--accent-cyan); border: 1px solid rgba(0, 242, 254, 0.25); padding: 6px 14px; border-radius: 6px; font-size: 12px; font-weight: 700; display: inline-flex; align-items: center; gap: 6px;">🎬 Phim 4K 24fps</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- TẬP 3 -->
+        <div class="episode-card tilt-card" style="background: var(--bg-card); border: 1px solid rgba(255, 230, 0, 0.3); border-radius: 14px; overflow: hidden; display: flex; flex-direction: column;">
+          <div style="position: relative; aspect-ratio: 16/9; overflow: hidden; background: #000; display: flex; align-items: center; justify-content: center;">
+            <img src="assets/3_MODEL_SHEET_BREACH.jpg" alt="Tập 3 Breach" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.55;">
+            <div style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(11,14,20,0.9), transparent);"></div>
+            <div style="position: absolute; top: 12px; left: 12px; background: rgba(255, 230, 0, 0.2); color: var(--accent-yellow); border: 1px solid var(--accent-yellow); padding: 4px 10px; border-radius: 6px; font-size: 11px; font-weight: 800;">ĐANG SẢN XUẤT • TIẾN ĐỘ 60%</div>
+            <div style="position: absolute; text-align: center; padding: 10px;">
+              <span style="font-size: 24px;">⚡</span>
+              <div style="font-size: 14px; font-weight: 800; color: #fff;">GA NGẦM METRO 04 & TARTARUS</div>
+            </div>
+          </div>
+          <div style="padding: 20px; flex: 1; display: flex; flex-direction: column; justify-content: space-between;">
+            <div>
+              <div style="font-size: 12px; color: var(--accent-red); font-weight: 700; margin-bottom: 6px;">TẬP 03 • ĐỘT KÍCH NGỤC TỐI (#031 - #040)</div>
+              <h3 style="font-size: 18px; margin-bottom: 10px; color: #fff;">Cú Đấm Chấn Động Của Breach</h3>
+              <p style="font-size: 13px; color: var(--text-sub); line-height: 1.6; margin-bottom: 16px;">Omen và Cypher thâm nhập Ga ngầm Metro 04, kích hoạt tín hiệu khẩn cấp để Breach dùng cánh tay cơ khí Rolling Thunder phá vỡ tầng cửa thép kiên cố nhất Tartarus.</p>
+            </div>
+            <div>
+              <div style="display: flex; justify-content: space-between; font-size: 12px; margin-bottom: 6px;">
+                <span style="color: var(--text-sub);">Cảnh 1-5 Đã Render • Sẵn Sàng Cảnh 6</span>
+                <strong style="color: var(--accent-yellow);">60%</strong>
+              </div>
+              <div style="width: 100%; height: 6px; background: #090d14; border-radius: 4px; overflow: hidden;">
+                <div style="width: 60%; height: 100%; background: linear-gradient(90deg, #ffe600, #ff4655);"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- BẢNG KHUNG XƯƠNG 10 CHƯƠNG MÙA 1 -->
+      <div style="background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 14px; padding: 24px; overflow-x: auto;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; flex-wrap: wrap; gap: 10px;">
+          <div>
+            <span style="font-size: 12px; color: var(--accent-cyan); font-weight: 800; text-transform: uppercase;">LỘ TRÌNH ĐIỆN ẢNH CHI TIẾT</span>
+            <h3 style="font-size: 18px; color: #fff; margin-top: 4px;">🦴 KHUNG XƯƠNG 10 CHƯƠNG — MÙA 1 (8 HỒI • 32 TRUNG SỰ KIỆN • 137 TIỂU SỰ KIỆN)</h3>
+          </div>
+          <span style="background: rgba(0, 242, 254, 0.15); color: var(--accent-cyan); padding: 4px 12px; border-radius: 20px; font-size: 12px; font-weight: 700; border: 1px solid rgba(0, 242, 254, 0.3);">VẬN HÀNH BỞI VNXLINH VLR</span>
+        </div>
+
+        <table style="width: 100%; border-collapse: collapse; min-width: 650px; font-size: 13px;">
+          <thead>
+            <tr style="border-bottom: 1px solid var(--border-color); text-align: left; color: var(--text-sub); font-size: 11px; text-transform: uppercase;">
+              <th style="padding: 12px 8px;">Chương</th>
+              <th style="padding: 12px 8px;">Tên Chương Điện Ảnh</th>
+              <th style="padding: 12px 8px;">Dải Sự Kiện</th>
+              <th style="padding: 12px 8px;">Bối Cảnh / Chiến Địa</th>
+              <th style="padding: 12px 8px;">Trạng Thái</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-bottom: 1px solid rgba(255,255,255,0.05);">
+              <td style="padding: 12px 8px; font-weight: 700; color: var(--accent-cyan);">CHƯƠNG 01</td>
+              <td style="padding: 12px 8px; font-weight: 600; color: #fff;">Bóng Ma Của Bảy Quả Spike</td>
+              <td style="padding: 12px 8px; color: var(--text-sub);">#001 - #009</td>
+              <td style="padding: 12px 8px; color: var(--text-sub);">Bind • Hoang Mạc Morocco</td>
+              <td style="padding: 12px 8px;"><span style="background: rgba(0,230,118,0.15); color: #00e676; padding: 4px 10px; border-radius: 20px; font-weight: 700; font-size: 11px;">ĐÃ XUẤT BẢN 100%</span></td>
+            </tr>
+            <tr style="border-bottom: 1px solid rgba(255,255,255,0.05);">
+              <td style="padding: 12px 8px; font-weight: 700; color: var(--accent-cyan);">CHƯƠNG 02</td>
+              <td style="padding: 12px 8px; font-weight: 600; color: #fff;">Mặt Biển Rỗng & Sóng Thần 10.000 Mét</td>
+              <td style="padding: 12px 8px; color: var(--text-sub);">#010 - #030</td>
+              <td style="padding: 12px 8px; color: var(--text-sub);">Bí Cảnh Biển Canopy Sanctuary</td>
+              <td style="padding: 12px 8px;"><span style="background: rgba(0,230,118,0.15); color: #00e676; padding: 4px 10px; border-radius: 20px; font-weight: 700; font-size: 11px;">ĐÃ XUẤT BẢN 100%</span></td>
+            </tr>
+            <tr style="border-bottom: 1px solid rgba(255,255,255,0.05);">
+              <td style="padding: 12px 8px; font-weight: 700; color: var(--accent-yellow);">CHƯƠNG 03</td>
+              <td style="padding: 12px 8px; font-weight: 600; color: #fff;">Đột Kích Ga Ngầm Metro 04 & Ngục Tartarus</td>
+              <td style="padding: 12px 8px; color: var(--text-sub);">#031 - #040</td>
+              <td style="padding: 12px 8px; color: var(--text-sub);">Ga Ngầm Metro 04 • Tartarus</td>
+              <td style="padding: 12px 8px;"><span style="background: rgba(255,230,0,0.15); color: var(--accent-yellow); padding: 4px 10px; border-radius: 20px; font-weight: 700; font-size: 11px;">ĐANG SẢN XUẤT 60%</span></td>
+            </tr>
+            <tr style="border-bottom: 1px solid rgba(255,255,255,0.05);">
+              <td style="padding: 12px 8px; font-weight: 700; color: var(--text-sub);">CHƯƠNG 04</td>
+              <td style="padding: 12px 8px; font-weight: 600; color: #cbd5e1;">Bức Màn Tro Tàn & Bẫy Dây Vô Hình</td>
+              <td style="padding: 12px 8px; color: var(--text-sub);">#041 - #055</td>
+              <td style="padding: 12px 8px; color: var(--text-sub);">Thành Phố Nổi Ascent</td>
+              <td style="padding: 12px 8px;"><span style="background: rgba(148,163,184,0.1); color: var(--text-sub); padding: 4px 10px; border-radius: 20px; font-size: 11px;">KỊCH BẢN HOÀN TẤT</span></td>
+            </tr>
+            <tr style="border-bottom: 1px solid rgba(255,255,255,0.05);">
+              <td style="padding: 12px 8px; font-weight: 700; color: var(--text-sub);">CHƯƠNG 05</td>
+              <td style="padding: 12px 8px; font-weight: 600; color: #cbd5e1;">Cơn Thịnh Nộ Của Băng Tuyết Vĩnh Cửu</td>
+              <td style="padding: 12px 8px; color: var(--text-sub);">#056 - #070</td>
+              <td style="padding: 12px 8px; color: var(--text-sub);">Băng Cốc Icebox Cực Bắc</td>
+              <td style="padding: 12px 8px;"><span style="background: rgba(148,163,184,0.1); color: var(--text-sub); padding: 4px 10px; border-radius: 20px; font-size: 11px;">KỊCH BẢN HOÀN TẤT</span></td>
+            </tr>
+            <tr style="border-bottom: 1px solid rgba(255,255,255,0.05);">
+              <td style="padding: 12px 8px; font-weight: 700; color: var(--text-sub);">CHƯƠNG 06</td>
+              <td style="padding: 12px 8px; font-weight: 600; color: #cbd5e1;">Hầm Ngầm Kingdom & Hạt Nhân Radianite</td>
+              <td style="padding: 12px 8px; color: var(--text-sub);">#071 - #088</td>
+              <td style="padding: 12px 8px; color: var(--text-sub);">Trụ Sở Kingdom Alpha</td>
+              <td style="padding: 12px 8px;"><span style="background: rgba(148,163,184,0.1); color: var(--text-sub); padding: 4px 10px; border-radius: 20px; font-size: 11px;">KỊCH BẢN HOÀN TẤT</span></td>
+            </tr>
+            <tr style="border-bottom: 1px solid rgba(255,255,255,0.05);">
+              <td style="padding: 12px 8px; font-weight: 700; color: var(--text-sub);">CHƯƠNG 07</td>
+              <td style="padding: 12px 8px; font-weight: 600; color: #cbd5e1;">Cơn Bão Cắt & Cánh Cổng Không Gian</td>
+              <td style="padding: 12px 8px; color: var(--text-sub);">#089 - #105</td>
+              <td style="padding: 12px 8px; color: var(--text-sub);">Thung Lũng Gió Breeze</td>
+              <td style="padding: 12px 8px;"><span style="background: rgba(148,163,184,0.1); color: var(--text-sub); padding: 4px 10px; border-radius: 20px; font-size: 11px;">KỊCH BẢN HOÀN TẤT</span></td>
+            </tr>
+            <tr style="border-bottom: 1px solid rgba(255,255,255,0.05);">
+              <td style="padding: 12px 8px; font-weight: 700; color: var(--text-sub);">CHƯƠNG 08</td>
+              <td style="padding: 12px 8px; font-weight: 600; color: #cbd5e1;">Ánh Sáng Khởi Nguyên & Vết Nứt Thực Tại</td>
+              <td style="padding: 12px 8px; color: var(--text-sub);">#106 - #120</td>
+              <td style="padding: 12px 8px; color: var(--text-sub);">Khu Nghiên Cứu Fractal</td>
+              <td style="padding: 12px 8px;"><span style="background: rgba(148,163,184,0.1); color: var(--text-sub); padding: 4px 10px; border-radius: 20px; font-size: 11px;">KỊCH BẢN HOÀN TẤT</span></td>
+            </tr>
+            <tr>
+              <td style="padding: 12px 8px; font-weight: 700; color: var(--accent-red);">CHƯƠNG 09 - 10</td>
+              <td style="padding: 12px 8px; font-weight: 600; color: #fff;">Đại Chiến 7 Quả Spike • Phán Quyết Terra</td>
+              <td style="padding: 12px 8px; color: var(--text-sub);">#121 - #137</td>
+              <td style="padding: 12px 8px; color: var(--text-sub);">Tâm Chấn Thảm Họa Toàn Cầu</td>
+              <td style="padding: 12px 8px;"><span style="background: rgba(255,70,85,0.15); color: var(--accent-red); padding: 4px 10px; border-radius: 20px; font-weight: 700; font-size: 11px;">HỒI KẾT ĐỈNH CAO</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+<section id="terraradia" class="content-section reveal-section">
+      <div class="section-head">
+        <span class="sec-subtitle">// HỒ SƠ TUYỆT MẬT ĐÃ GIẢI MÃ</span>
+        <h2 class="sec-title">AGENT CLASSIFIED DOSSIER</h2>
+        <p class="sec-desc">Tập tài liệu mật về 3 đặc vụ tiên phong trong chiến dịch đột kích ngục Tartarus & giải mã Hộp Đen.</p>
+      </div>
+
+      <!-- Agent Model Sheets Grid with Military Dossier Details -->
+      <div class="agents-gallery">
+        
+        <!-- AGENT 1: OMEN -->
+        <div class="dossier-card tilt-card">
+          <div class="stamp-wrapper">
+            <span class="stamp-classified">CLASSIFIED</span>
+            <span class="stamp-declassified">DECLASSIFIED</span>
+          </div>
+
+          <div class="agent-img-wrap">
+            <img src="assets/1_MODEL_SHEET_OMEN.jpg" alt="Agent Omen Model Sheet" class="agent-art">
+            <span class="role-pill">CONTROLLER</span>
+            <div class="agent-live-status">
+              <span class="status-dot-blink"></span>
+              <span>STATUS: ACTIVE</span>
+            </div>
+          </div>
+
+          <div class="agent-info">
+            <div class="agent-header-row">
+              <div>
+                <span class="agent-code">DOSSIER #01 • CODENAME: SHADOW</span>
+                <h3>OMEN</h3>
+              </div>
+              <span class="agent-origin-tag">Morocco Ruins</span>
+            </div>
+
+            <p>Bóng ma trỗi dậy từ hoang mạc Bind. Nắm giữ mảnh ký ức về thảm họa Radianite đầu tiên, người mở đường trong các cuộc đột kích ngầm tầng sâu.</p>
+            
+            <!-- Stats Bars -->
+            <div class="agent-stats">
+              <div class="stat-row">
+                <span class="stat-name">Combat (Tác Chiến)</span>
+                <span class="stat-val">94%</span>
+                <div class="stat-bar-bg"><div class="stat-bar-fill fill-red" style="--val: 94%;"></div></div>
+              </div>
+              <div class="stat-row">
+                <span class="stat-name">Stealth (Ẩn Mật)</span>
+                <span class="stat-val">99%</span>
+                <div class="stat-bar-bg"><div class="stat-bar-fill fill-cyan" style="--val: 99%;"></div></div>
+              </div>
+              <div class="stat-row">
+                <span class="stat-name">Tech (Công Nghệ)</span>
+                <span class="stat-val">70%</span>
+                <div class="stat-bar-bg"><div class="stat-bar-fill fill-gold" style="--val: 70%;"></div></div>
+              </div>
+              <div class="stat-row">
+                <span class="stat-name">Leadership (Chỉ Huy)</span>
+                <span class="stat-val">88%</span>
+                <div class="stat-bar-bg"><div class="stat-bar-fill fill-green" style="--val: 88%;"></div></div>
+              </div>
+            </div>
+
+            <div class="dossier-footer">
+              <span class="df-label">VŨ KHÍ TỦ:</span>
+              <span class="df-val">Ghost • Vandal • Hư Không Chi Nhận</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- AGENT 2: CYPHER -->
+        <div class="dossier-card tilt-card">
+          <div class="stamp-wrapper">
+            <span class="stamp-classified">CLASSIFIED</span>
+            <span class="stamp-declassified">DECLASSIFIED</span>
+          </div>
+
+          <div class="agent-img-wrap">
+            <img src="assets/2_MODEL_SHEET_CYPHER.jpg" alt="Agent Cypher Model Sheet" class="agent-art">
+            <span class="role-pill">SENTINEL</span>
+            <div class="agent-live-status">
+              <span class="status-dot-blink"></span>
+              <span>STATUS: ACTIVE</span>
+            </div>
+          </div>
+
+          <div class="agent-info">
+            <div class="agent-header-row">
+              <div>
+                <span class="agent-code">DOSSIER #02 • CODENAME: NETWORK</span>
+                <h3>CYPHER</h3>
+              </div>
+              <span class="agent-origin-tag">Haven Tower</span>
+            </div>
+
+            <p>Bậc thầy mật mã và giám sát. Người trích xuất thành công Hộp Đen từ trạm Haven trước khi cơn sóng thần năng lượng 10KM ập tới.</p>
+            
+            <!-- Stats Bars -->
+            <div class="agent-stats">
+              <div class="stat-row">
+                <span class="stat-name">Combat (Tác Chiến)</span>
+                <span class="stat-val">82%</span>
+                <div class="stat-bar-bg"><div class="stat-bar-fill fill-red" style="--val: 82%;"></div></div>
+              </div>
+              <div class="stat-row">
+                <span class="stat-name">Stealth (Ẩn Mật)</span>
+                <span class="stat-val">95%</span>
+                <div class="stat-bar-bg"><div class="stat-bar-fill fill-cyan" style="--val: 95%;"></div></div>
+              </div>
+              <div class="stat-row">
+                <span class="stat-name">Tech (Công Nghệ)</span>
+                <span class="stat-val">98%</span>
+                <div class="stat-bar-bg"><div class="stat-bar-fill fill-gold" style="--val: 98%;"></div></div>
+              </div>
+              <div class="stat-row">
+                <span class="stat-name">Leadership (Chỉ Huy)</span>
+                <span class="stat-val">92%</span>
+                <div class="stat-bar-bg"><div class="stat-bar-fill fill-green" style="--val: 92%;"></div></div>
+              </div>
+            </div>
+
+            <div class="dossier-footer">
+              <span class="df-label">VŨ KHÍ TỦ:</span>
+              <span class="df-val">Spycam • Trapwire • Cyber Cage</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- AGENT 3: BREACH -->
+        <div class="dossier-card tilt-card">
+          <div class="stamp-wrapper">
+            <span class="stamp-classified">CLASSIFIED</span>
+            <span class="stamp-declassified">DECLASSIFIED</span>
+          </div>
+
+          <div class="agent-img-wrap">
+            <img src="assets/3_MODEL_SHEET_BREACH.jpg" alt="Agent Breach Model Sheet" class="agent-art">
+            <span class="role-pill">INITIATOR</span>
+            <div class="agent-live-status">
+              <span class="status-dot-blink"></span>
+              <span>STATUS: ACTIVE</span>
+            </div>
+          </div>
+
+          <div class="agent-info">
+            <div class="agent-header-row">
+              <div>
+                <span class="agent-code">DOSSIER #03 • CODENAME: QUAKE</span>
+                <h3>BREACH</h3>
+              </div>
+              <span class="agent-origin-tag">Metro Sector 04</span>
+            </div>
+
+            <p>Mũi khoan chấn động thiết giáp. Người điều khiển đoàn tàu bọc thép bí mật đón Omen và Cypher thoát khỏi ngục tối Tartarus.</p>
+            
+            <!-- Stats Bars -->
+            <div class="agent-stats">
+              <div class="stat-row">
+                <span class="stat-name">Combat (Tác Chiến)</span>
+                <span class="stat-val">98%</span>
+                <div class="stat-bar-bg"><div class="stat-bar-fill fill-red" style="--val: 98%;"></div></div>
+              </div>
+              <div class="stat-row">
+                <span class="stat-name">Stealth (Ẩn Mật)</span>
+                <span class="stat-val">40%</span>
+                <div class="stat-bar-bg"><div class="stat-bar-fill fill-cyan" style="--val: 40%;"></div></div>
+              </div>
+              <div class="stat-row">
+                <span class="stat-name">Tech (Công Nghệ)</span>
+                <span class="stat-val">85%</span>
+                <div class="stat-bar-bg"><div class="stat-bar-fill fill-gold" style="--val: 85%;"></div></div>
+              </div>
+              <div class="stat-row">
+                <span class="stat-name">Leadership (Chỉ Huy)</span>
+                <span class="stat-val">90%</span>
+                <div class="stat-bar-bg"><div class="stat-bar-fill fill-green" style="--val: 90%;"></div></div>
+              </div>
+            </div>
+
+            <div class="dossier-footer">
+              <span class="df-label">VŨ KHÍ TỦ:</span>
+              <span class="df-val">Bionic Arm • Fault Line • Rolling Thunder</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Episodes Status Bar -->
+      <div class="episodes-timeline">
+        <div class="ep-box ep-done tilt-card">
+          <span class="ep-status">✓ HOÀN THÀNH 100%</span>
+          <h4>Tập 1: Thức Tỉnh Bind</h4>
+          <p>Khai mở năng lượng bóng tối & 7 quả Spike.</p>
+        </div>
+
+        <div class="ep-box ep-done tilt-card">
+          <span class="ep-status">✓ HOÀN THÀNH 100%</span>
+          <h4>Tập 2: Mật Mã Hộp Đen Haven</h4>
+          <p>Cuộc giải cứu dữ liệu giữa cơn sóng thần 10KM.</p>
+        </div>
+
+        <div class="ep-box ep-active tilt-card">
+          <span class="ep-status status-pulse">⚡ ĐANG PHÁT HÀNH</span>
+          <h4>Tập 3: Ngục Tối Tartarus & Ga Metro 04</h4>
+          <p>Đột nhập Buồng Giam 00 & Tàu bọc thép của Breach.</p>
+        </div>
+      </div>
+    </section>
+
+<section id="battlefield" class="content-section reveal-section">
+      <div class="section-head">
+        <span class="sec-subtitle">// ĐỊA BÀN CHIẾN DỊCH TERRA-RADIA</span>
+        <h2 class="sec-title">BẢN ĐỒ CHIẾN THUẬT VALORANT</h2>
+        <p class="sec-desc">3 cứ điểm then chốt nối liền hành trình của Omen, Cypher và Breach trong dòng thời gian Mùa 1.</p>
+      </div>
+
+      
+      <!-- Đại Bản Đồ Siêu Hành Tinh Terra-Radia -->
+      <div style="background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 14px; padding: 20px; margin-bottom: 24px; display: flex; flex-direction: column; gap: 16px;">
+        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
+          <div>
+            <span style="font-size: 11px; color: var(--accent-cyan); font-weight: 800; letter-spacing: 1px;">TERRA-RADIA MACRO ATLAS</span>
+            <h3 style="font-size: 18px; color: #fff; margin-top: 4px;">Đại Bản Đồ Gốc Siêu Hành Tinh (Gấp 3 Lần Trái Đất)</h3>
+          </div>
+          <span style="background: rgba(255, 70, 85, 0.15); color: var(--accent-red); padding: 4px 12px; border-radius: 20px; font-size: 12px; font-weight: 700; border: 1px solid rgba(255, 70, 85, 0.3);">10 SIÊU ĐÔ THỊ • 12 BÍ CẢNH • 3 CẤM ĐỊA</span>
+        </div>
+        <div style="position: relative; border-radius: 10px; overflow: hidden; border: 1px solid rgba(0, 242, 254, 0.25); aspect-ratio: 16/9; max-height: 480px; background: #050810;">
+          <img src="assets/BAN_DO_GOC_VI_MO_TERRA_RADIA.jpg" alt="Đại Bản Đồ Gốc Vĩ Mô Terra-Radia" style="width: 100%; height: 100%; object-fit: contain;">
+          <div style="position: absolute; bottom: 12px; left: 12px; background: rgba(11,14,20,0.85); border: 1px solid rgba(255,255,255,0.15); padding: 6px 12px; border-radius: 6px; font-size: 12px; color: #cbd5e1;">
+            📍 Bức tường năng lượng & Tọa độ kích hoạt 7 Quả Spike
+          </div>
+        </div>
+      </div>
+
+      <div class="tactical-map-container">
+        <!-- SVG Interactive Tactical Map -->
+        <svg class="tactical-svg" viewBox="0 0 900 500" preserveAspectRatio="xMidYMid meet">
+          <defs>
+            <linearGradient id="lineGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.9" />
+              <stop offset="100%" stop-color="#ff4655" stop-opacity="0.9" />
+            </linearGradient>
+            <linearGradient id="lineGrad2" x1="0%" y1="100%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#ff4655" stop-opacity="0.9" />
+              <stop offset="100%" stop-color="#ffbe3b" stop-opacity="0.9" />
+            </linearGradient>
+            <filter id="glowFilter" x="-20%" y="-20%" width="140%" height="140%">
+              <feGaussianBlur stdDeviation="4" result="blur" />
+              <feComposite in="SourceGraphic" in2="blur" operator="over" />
+            </filter>
+          </defs>
+
+          <!-- Radar Grid Lines -->
+          <circle cx="450" cy="250" r="220" class="radar-circle" />
+          <circle cx="450" cy="250" r="140" class="radar-circle" />
+          <circle cx="450" cy="250" r="60" class="radar-circle" />
+          <line x1="50" y1="250" x2="850" y2="250" class="radar-axis" />
+          <line x1="450" y1="50" x2="450" y2="450" class="radar-axis" />
+
+          <!-- Tactical Connection Paths -->
+          <path d="M 180 340 Q 300 180 470 160" class="tactical-path path-1" />
+          <path d="M 470 160 Q 620 220 740 330" class="tactical-path path-2" />
+          <path d="M 740 330 Q 450 430 180 340" class="tactical-path path-3" />
+
+          <!-- Location 1: BIND -->
+          <g class="map-node node-bind" onclick="selectMapNode('bind')" transform="translate(180, 340)">
+            <circle r="22" class="node-pulse" />
+            <circle r="12" class="node-core cyan-core" />
+            <text y="-28" text-anchor="middle" class="node-label">BIND [TẬP 1]</text>
+            <text y="36" text-anchor="middle" class="node-sub">Hoang mạc Ma-rốc</text>
+          </g>
+
+          <!-- Location 2: HAVEN -->
+          <g class="map-node node-haven" onclick="selectMapNode('haven')" transform="translate(470, 160)">
+            <circle r="22" class="node-pulse" />
+            <circle r="12" class="node-core red-core" />
+            <text y="-28" text-anchor="middle" class="node-label">HAVEN [TẬP 2]</text>
+            <text y="36" text-anchor="middle" class="node-sub">Đền Thimphu, Bhutan</text>
+          </g>
+
+          <!-- Location 3: TARTARUS METRO -->
+          <g class="map-node node-tartarus" onclick="selectMapNode('tartarus')" transform="translate(740, 330)">
+            <circle r="22" class="node-pulse" />
+            <circle r="12" class="node-core gold-core" />
+            <text y="-28" text-anchor="middle" class="node-label">TARTARUS [TẬP 3]</text>
+            <text y="36" text-anchor="middle" class="node-sub">Ga Ngầm Metro 04</text>
+          </g>
+        </svg>
+
+        <!-- Dynamic Map Detail Card -->
+        <div class="map-info-panel" id="mapInfoPanel">
+          <div class="mip-tag" id="mipTag">TỌA ĐỘ CHIẾN DỊCH: BIND</div>
+          <h3 class="mip-title" id="mipTitle">BIND — Hoang Mạc & Thức Tỉnh Bóng Tối</h3>
+          <p class="mip-desc" id="mipDesc">
+            Căn cứ phòng thí nghiệm ngầm chứa 7 quả Spike Radianite cổ xưa. Nơi Omen phục hồi một phần ký ức bị đánh cắp sau thảm họa First Light và bắt đầu cuộc săn lùng Hộp Đen.
+          </p>
+          <div class="mip-stats">
+            <span class="mips-item"><strong>Nhân vật:</strong> <span id="mipAgent">Omen</span></span>
+            <span class="mips-item"><strong>Tình trạng:</strong> <span class="green-text" id="mipStatus">100% Hoàn Thành</span></span>
+            <span class="mips-item"><strong>Cấp độ nguy hiểm:</strong> <span class="red-text" id="mipThreat">ALPHA RADIANITE</span></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+<section id="bts-pipeline" class="bts-section reveal-section">
+      <div class="section-head">
+        <span class="sec-subtitle">// HẬU TRƯỜNG SẢN XUẤT</span>
+        <h2 class="sec-title">TRI THỨC NHÂN TẠO ĐẰNG SAU MỖI KHUNG HÌNH</h2>
+        <p class="sec-desc">Từ một ý tưởng thô đến đoạn phim ARRI 4K 10 giây — quy trình đứng sau từng cú máy Terra-Radia.</p>
+      </div>
+
+      <div class="pipeline-flow">
+        <div class="pipe-step reveal-item tilt-card">
+          <div class="pipe-num">01</div>
+          <div class="pipe-icon sym-claude-p">C</div>
+          <h4>CLAUDE</h4>
+          <p>Viết kịch bản 137 tiểu sự kiện, phân tách tâm lý nhân vật và nhịp độ hành động từng khung hình.</p>
+          <span class="pipe-role">Narrative Brain</span>
+        </div>
+        <div class="pipe-connector">
+          <div class="pipe-arrow">→</div>
+        </div>
+        <div class="pipe-step reveal-item tilt-card">
+          <div class="pipe-num">02</div>
+          <div class="pipe-icon sym-anti-p">A</div>
+          <h4>ANTIGRAVITY</h4>
+          <p>Tổng chỉ huy điều phối: Đóng gói prompt, quản lý Model Sheet, duy trì PROGRESS_STATE, phát triển nền tảng.</p>
+          <span class="pipe-role">Orchestrator</span>
+        </div>
+        <div class="pipe-connector">
+          <div class="pipe-arrow">→</div>
+        </div>
+        <div class="pipe-step reveal-item tilt-card">
+          <div class="pipe-num">03</div>
+          <div class="pipe-icon sym-gemini-p">G</div>
+          <h4>GEMINI</h4>
+          <p>Render video điện ảnh ARRI Master Prime 4K, tạo Model Sheet nhân vật và hiệu ứng ánh sáng Radianite.</p>
+          <span class="pipe-role">Visual Engine</span>
+        </div>
+        <div class="pipe-connector">
+          <div class="pipe-arrow">→</div>
+        </div>
+        <div class="pipe-step reveal-item tilt-card">
+          <div class="pipe-num">04</div>
+          <div class="pipe-icon sym-capcut-p">✂</div>
+          <h4>CAPCUT</h4>
+          <p>Cắt dựng, beat sync Phonk, Impact Zoom 115%, meme overlay và xuất bản 9:16 Shorts / TikTok.</p>
+          <span class="pipe-role">Post Production</span>
+        </div>
+      </div>
+    </section>
+
+<section class="terminal-section reveal-section">
+      <div class="term-window">
+        <div class="term-topbar">
+          <div class="term-dots">
+            <span class="tdot red"></span>
+            <span class="tdot yellow"></span>
+            <span class="tdot green"></span>
+          </div>
+          <span class="term-title">vnxlinh@terra-radia:~/production</span>
+        </div>
+        <div class="term-body" id="termBody">
+          <div class="term-line"><span class="t-prompt">$</span> <span class="t-cmd">init_universe</span> --season 1 --episodes 8</div>
+          <div class="term-line"><span class="t-ok">✓</span> World: Terra-Radia initialized (8 Acts, 32 Events, 137 Details)</div>
+          <div class="term-line"><span class="t-prompt">$</span> <span class="t-cmd">deploy_agent</span> --name Omen --role Controller</div>
+          <div class="term-line"><span class="t-ok">✓</span> Agent OMEN loaded from Bind desert ruins</div>
+          <div class="term-line"><span class="t-prompt">$</span> <span class="t-cmd">deploy_agent</span> --name Cypher --role Sentinel</div>
+          <div class="term-line"><span class="t-ok">✓</span> Agent CYPHER loaded from Haven comm tower</div>
+          <div class="term-line"><span class="t-prompt">$</span> <span class="t-cmd">deploy_agent</span> --name Breach --role Initiator</div>
+          <div class="term-line"><span class="t-ok">✓</span> Agent BREACH loaded with armored train</div>
+          <div class="term-line"><span class="t-prompt">$</span> <span class="t-cmd">render_scene</span> --ep 3 --scene 6 --quality ARRI_4K</div>
+          <div class="term-line"><span class="t-warn">⚡</span> Rendering in progress... Breach extraction sequence</div>
+          <div class="term-line"><span class="t-prompt">$</span> <span class="t-cmd">status</span> --channel VNxLinh_VLR</div>
+          <div class="term-line"><span class="t-ok">✓</span> YouTube: ACTIVE | TikTok: ACTIVE | Discord: STANDBY</div>
+          <div class="term-line blink-cursor"><span class="t-prompt">$</span> <span class="cursor-block">_</span></div>
+        </div>
+      </div>
+    </section>
+
+<section class="parallax-motto reveal-section">
+      <div class="motto-bg-text">RADIANITE</div>
+      <div class="motto-content">
+        <span class="motto-label">TRIẾT LÝ SÁNG TẠO</span>
+        <h2 class="motto-text">"Không cần Siêu Máy Tính — Chỉ cần<br><span class="gradient-title">3 AI và 1 Tầm Nhìn.</span>"</h2>
+        <p class="motto-sub">Mọi thứ bạn thấy trên trang web này — từ Model Sheet nhân vật, kịch bản phim cho đến chính trang web này — đều được tạo ra bởi sức mạnh phối hợp của Claude, Gemini và Antigravity dưới sự chỉ đạo của một người duy nhất.</p>
+      </div>
+    </section>
+
+<section class="stats-counter-section reveal-section">
+      <div class="counter-grid">
+        <div class="counter-card tilt-card">
+          <span class="counter-num" data-target="8">0</span>
+          <span class="counter-unit">Hồi</span>
+          <span class="counter-label">Cốt Truyện Terra-Radia</span>
+        </div>
+        <div class="counter-card tilt-card">
+          <span class="counter-num" data-target="137">0</span>
+          <span class="counter-unit">Tiểu Tiết</span>
+          <span class="counter-label">Kịch Bản Chi Tiết</span>
+        </div>
+        <div class="counter-card tilt-card">
+          <span class="counter-num" data-target="3">0</span>
+          <span class="counter-unit">AI Models</span>
+          <span class="counter-label">Liên Minh Phối Hợp</span>
+        </div>
+        <div class="counter-card tilt-card">
+          <span class="counter-num" data-target="240">0</span>
+          <span class="counter-unit">Hz</span>
+          <span class="counter-label">Tần Số Quét Màn Hình</span>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ========================================================
+         LIÊN KẾT NGƯỢC: TỪ PHIM TRỞ LẠI ĐĂNG KÝ KÊNH CHÍNH
+         ======================================================== -->
+    <section class="movie-to-channel-cta reveal-section">
+      <div class="cta-inner tilt-card">
+        <div class="cta-badge">ĐÓN XEM TẬP 3 CÔNG CHIẾU ĐỘC QUYỀN</div>
+        <h3>THEO DÕI TOÀN BỘ HỆ SINH THÁI ĐỂ ĐÓN XEM TẬP 3</h3>
+        <p>Phân cảnh Breach lái đoàn tàu bọc thép chấn động giải cứu Omen & Cypher tại Buồng Giam 00 đang trong giai đoạn hoàn thiện kết xuất ARRI 4K. Đăng ký YouTube, Follow TikTok và Like Fanpage Facebook để không bỏ lỡ ngày công chiếu!</p>
+        <div class="cta-buttons">
+          <a href="https://youtube.com/@vnxlinhvlr?sub_confirmation=1" target="_blank" rel="noopener" class="btn-cta-yt">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+            Đăng Ký YouTube
+          </a>
+          <a href="https://tiktok.com/@vnxlinhvlr" target="_blank" rel="noopener" class="btn-cta-tt">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64c.298-.002.595.042.88.13V9.4a6.33 6.33 0 0 0-1-.08A6.34 6.34 0 0 0 3 15.66a6.34 6.34 0 0 0 10.82 4.47V10.8a8.28 8.28 0 0 0 4.82 1.54V8.89a4.84 4.84 0 0 1 .95-.2z"/></svg>
+            TikTok Viral
+          </a>
+          <a href="https://facebook.com/vnxlinhvlr" target="_blank" rel="noopener" class="btn-cta-fb">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            Facebook Page
+          </a>
+          <a href="#channels" class="btn-cta-back">
+            ↑ Quay Lại Đầu Trang
+          </a>
+        </div>
+      </div>
+    </section>
+
+
+  </div>
+
+<footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <h3>VNxLinh <span class="red-text">VLR</span></h3>
+          <p>Gaming Content Creator & Multi-AI Cinematic Director.</p>
+        </div>
+        <div class="footer-links-list">
+          <a href="#hero">Về Đầu Trang ↑</a>
+          <a href="https://youtube.com/@vnxlinhvlr" target="_blank" rel="noopener">YouTube</a>
+          <a href="https://tiktok.com/@vnxlinhvlr" target="_blank" rel="noopener">TikTok</a>
+          <a href="https://streamlabs.com/vnxlinhvlr/tip" target="_blank" rel="noopener">Donate</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 <strong>VNxLinh VLR</strong>. All rights reserved. Sẵn sàng phát hành trên Google Firebase Hosting.</p>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- BACK TO TOP ROCKET BUTTON -->
+  <button id="rocketBtn" class="rocket-btn" title="Phóng tên lửa về đầu trang!" onclick="launchRocket()">
+    <span class="rocket-icon">🚀</span>
+    <span class="rocket-flame"></span>
+  </button>
+
+  <!-- EASTER EGG FULL-SCREEN OVERLOAD MODAL -->
+  <div id="overloadModal" class="overload-modal">
+    <div class="overload-content">
+      <div class="overload-warning-icon">⚠️</div>
+      <h2 class="overload-title">CẢNH BÁO: RADIANITE OVERLOAD 500%</h2>
+      <p class="overload-desc">
+        Hệ thống phát hiện tần số xung nhịp năng lượng vượt ngưỡng an toàn! Liên minh Claude • Gemini • Antigravity đã kích hoạt giao thức tối đa.
+      </p>
+      <div class="overload-meters">
+        <div class="om-bar">
+          <span>Tác Chiến: 500%</span>
+          <div class="om-fill fill-red-om"></div>
+        </div>
+        <div class="om-bar">
+          <span>Sáng Tạo: 500%</span>
+          <div class="om-fill fill-cyan-om"></div>
+        </div>
+        <div class="om-bar">
+          <span>Sức Mạnh AI: 500%</span>
+          <div class="om-fill fill-gold-om"></div>
+        </div>
+      </div>
+      <button class="btn-primary" onclick="closeOverload()">Thiết Lập Lại Bình Thường</button>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div id="toast" class="toast">✓ Đã sao chép vào bộ nhớ tạm!</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
