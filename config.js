@@ -17,12 +17,12 @@ window.VNXLINH_CONFIG = {
 
   // 3. LINK MẠNG XÃ HỘI & LIÊN HỆ
   social: {
-    youtube: 'https://youtube.com/@vnxlinhvlr',
-    tiktok: 'https://tiktok.com/@vnxlinhvlr',
-    tiktokShop: 'https://www.tiktok.com/@vnxlinhvlr',
+    youtube: 'https://www.youtube.com/@linh.2891',
+    tiktok: 'https://www.tiktok.com/@vnxlinhgg',
+    tiktokShop: 'https://www.tiktok.com/@vnxlinhgg',
     facebook: 'https://www.facebook.com/thinhlang.vlr?locale=vi_VN',
-    streamlabs: 'https://streamlabs.com/vnxlinhvlr/tip',
-    email: 'contact.vnxlinhvlr@gmail.com'
+    streamlabs: '',
+    email: 'chuvanmanhlinh2004.a10@gmail.com'
   },
 
   // 4. DANH SÁCH 3 GÓI QUY TRÌNH AI (GIÁ SỐ NGUYÊN VNĐ ĐỂ TẠO QR CHÍNH XÁC)

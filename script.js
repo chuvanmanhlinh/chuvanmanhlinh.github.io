@@ -322,7 +322,7 @@ function copyCrosshair() {
 
 function copyEmail() {
   const emailEl = document.getElementById('contactMail');
-  const email = emailEl ? emailEl.innerText.trim() : 'contact.vnxlinhvlr@gmail.com';
+  const email = emailEl ? emailEl.innerText.trim() : 'chuvanmanhlinh2004.a10@gmail.com';
   copyText(email, '✓ Đã sao chép Email liên hệ & booking!');
   playSound('spike-beep', null);
 }
