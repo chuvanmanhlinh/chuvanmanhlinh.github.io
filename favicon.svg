@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="indigoBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#312e81"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="55%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+  </defs>
+  <!-- Full-bleed Indigo Badge (Zero white outer border) -->
+  <rect x="0" y="0" width="64" height="64" rx="13" fill="url(#indigoBg)"/>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="12" fill="none" stroke="url(#goldGrad)" stroke-width="2.5"/>
+
+  <!-- Big Bold Tactical T (Pure Crisp White) -->
+  <polygon points="8,11 44,11 39,20 28,20 28,53 19,53 19,20 12,20" fill="#ffffff"/>
+
+  <!-- Big Bold Tactical L (Metallic Gold) -->
+  <polygon points="33,25 42,20 42,44 56,44 51,53 33,53" fill="url(#goldGrad)"/>
+
+  <!-- Crosshair Diamond Accent (Metallic Gold) -->
+  <polygon points="49,10 54,15 49,20 44,15" fill="url(#goldGrad)"/>
+</svg>
