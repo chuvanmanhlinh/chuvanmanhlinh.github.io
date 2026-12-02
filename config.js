@@ -20,7 +20,7 @@ window.VNXLINH_CONFIG = {
     youtube: 'https://youtube.com/@vnxlinhvlr',
     tiktok: 'https://tiktok.com/@vnxlinhvlr',
     tiktokShop: 'https://www.tiktok.com/@vnxlinhvlr',
-    facebook: 'https://facebook.com/vnxlinhvlr',
+    facebook: 'https://www.facebook.com/thinhlang.vlr?locale=vi_VN',
     streamlabs: 'https://streamlabs.com/vnxlinhvlr/tip',
     email: 'contact.vnxlinhvlr@gmail.com'
   },
