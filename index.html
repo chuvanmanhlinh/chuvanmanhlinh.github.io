@@ -6,10 +6,10 @@
   <title>VNxLinh VLR — Official Gaming Portal & Vũ Trụ Terra-Radia</title>
   <meta name="description" content="Cổng thông tin chính thức của VNxLinh VLR: Video Highlight Valorant, Kênh YouTube Shorts, TikTok, Góc Setting, Bản đồ Chiến thuật và Vũ Trụ Điện Ảnh Terra-Radia.">
   
-  <!-- Fonts -->
+  <!-- Fonts (Taste Skill: Sora + Figtree + JetBrains Mono) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Rajdhani:wght@600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   
   <link rel="stylesheet" href="style.css">
 </head>
@@ -18,33 +18,25 @@
   <!-- SCROLL PROGRESS BAR (RED NEON) -->
   <div id="scrollProgressBar" class="scroll-progress-bar"></div>
 
-  <!-- RADIANITE CANVAS PARTICLE SYSTEM (INTERACTIVE BACKGROUND) -->
-  <canvas id="radianiteCanvas" class="particle-canvas"></canvas>
-
-  <!-- Background Cyber Atmosphere -->
-  <div class="bg-grid"></div>
-  <div class="glow-orb orb-1"></div>
-  <div class="glow-orb orb-2"></div>
-  <div class="glow-orb orb-3"></div>
+  <canvas id="radianiteCanvas" class="particle-canvas" aria-hidden="true"></canvas>
 
   <!-- FLOATING NAVBAR -->
   <header class="navbar">
     <div class="nav-container">
-      <a href="#hero" class="nav-logo" id="navLogo" title="Click 5 lần để kích hoạt Radianite Overload!">
+      <a href="#hero" class="nav-logo" id="navLogo">
         <span class="logo-box">VLR</span>
         <span class="logo-name">VNxLinh <span class="red-text">VLR</span></span>
-        <span class="logo-easter-badge" id="easterEggBadge">500%</span>
       </a>
 
       <nav class="nav-menu">
-        <a href="#channels" class="nav-link">Kênh & Facebook</a>
-        <a href="#highlights" class="nav-link">Highlight Clips</a>
-        <a href="#schedule" class="nav-link">Lịch Ra Clip</a>
-        <a href="#settings" class="nav-link">Setting & Aim Game</a>
-        <a href="#faq" class="nav-link">FAQ</a>
-        <a href="#contact" class="nav-link">Ủng Hộ & Booking</a>
-        <a href="#terraradia-hub" class="nav-link nav-btn-movie">🎬 Vũ Trụ Terra-Radia</a>
-</nav>
+        <a href="#channels" class="nav-link">Kênh & Shop</a>
+        <a href="#shop-affiliate" class="nav-link">Gear & Affiliate</a>
+        <a href="#ai-packs" class="nav-link nav-link-gold" style="display:none !important;">⚡ Gói Quy Trình AI</a>
+        <a href="#highlights" class="nav-link">Clips</a>
+        <a href="#settings" class="nav-link">Setting & Aim</a>
+        <a href="#contact" class="nav-link">Booking</a>
+        <a href="#terraradia-hub" class="nav-link nav-btn-movie">🎬 Terra-Radia</a>
+      </nav>
     </div>
   </header>
 
@@ -53,7 +45,7 @@
     <section id="hero" class="hero-section">
       <div class="hero-badge-live">
         <span class="live-pulse"></span>
-        <span>CREATOR & VALORANT CINEMATIC DIRECTOR</span>
+        <span>CREATOR • GEAR AFFILIATE • AI WORKFLOW BUILDER</span>
       </div>
 
       <h1 class="hero-title glitch-hover" data-glitch="VNXLINH VLR">
@@ -63,25 +55,24 @@
 
       <p class="hero-desc" id="heroDesc">
         <!-- Text typed out by script.js typewriter effect -->
-        Nơi hội tụ những pha xử lý One-Tap thót tim, meme outplay tấu hài cùng đồng đội và dự án phim điện ảnh độc quyền Terra-Radia được kiến tạo cùng liên minh Multi-AI (Claude • Gemini • Antigravity).
+        Nơi tổng hợp highlight Valorant, góc gear chuẩn thi đấu trên TikTok Shop &amp; Shopee Affiliate, vũ trụ phim Terra-Radia và các bộ quy trình AI đóng gói sẵn cho người mới bắt đầu.
       </p>
 
-            <div class="hero-actions">
-        <a href="https://youtube.com/@vnxlinhvlr" target="_blank" rel="noopener" class="btn-primary">
-          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
-          YouTube Channel
+      <div class="hero-actions">
+        <a href="#shop-affiliate" class="btn-primary">
+          <span>Xem Gear &amp; Affiliate →</span>
         </a>
-        <a href="https://tiktok.com/@vnxlinhvlr" target="_blank" rel="noopener" class="btn-secondary">
-          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64c.298-.002.595.042.88.13V9.4a6.33 6.33 0 0 0-1-.08A6.34 6.34 0 0 0 3 15.66a6.34 6.34 0 0 0 10.82 4.47V10.8a8.28 8.28 0 0 0 4.82 1.54V8.89a4.84 4.84 0 0 1 .95-.2z"/></svg>
-          TikTok Gaming
+        <a href="#channels" class="btn-secondary">
+          <span>Hệ Sinh Thái Kênh</span>
         </a>
-        <a href="https://facebook.com/vnxlinhvlr" target="_blank" rel="noopener" class="btn-fb">
-          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
-          Facebook Page
-        </a>
-        <a href="#terraradia-hub" class="btn-movie-jump">
-          <span>🎬 Khám Phá Vũ Trụ Terra-Radia ↓</span>
-        </a>
+      </div>
+
+      <div class="hero-sublinks">
+        <a href="https://youtube.com/@vnxlinhvlr" target="_blank" rel="noopener">YouTube</a>
+        <span>•</span>
+        <a href="https://tiktok.com/@vnxlinhvlr" target="_blank" rel="noopener">TikTok</a>
+        <span>•</span>
+        <a href="#terraradia-hub">Vũ Trụ Terra-Radia</a>
       </div>
 
       <!-- Quick Metrics Ribbon -->
@@ -91,16 +82,16 @@
           <span class="m-txt">Peak Rank Valorant</span>
         </div>
         <div class="m-card tilt-card">
+          <span class="m-num">GEAR &amp; SHOP</span>
+          <span class="m-txt">TikTok Shop • Shopee</span>
+        </div>
+        <div class="m-card tilt-card">
+          <span class="m-num">AI PLAYBOOK</span>
+          <span class="m-txt">Quy Trình Cho Người Mới</span>
+        </div>
+        <div class="m-card tilt-card">
           <span class="m-num">TERRA-RADIA</span>
-          <span class="m-txt">Vũ Trụ Điện Ảnh 8 Hồi</span>
-        </div>
-        <div class="m-card tilt-card">
-          <span class="m-num">MULTI-AI</span>
-          <span class="m-txt">Claude • Gemini • Antigravity</span>
-        </div>
-        <div class="m-card tilt-card">
-          <span class="m-num">DAILY</span>
-          <span class="m-txt">Shorts & Clips Outplay</span>
+          <span class="m-txt">Phim Điện Ảnh Multi-AI</span>
         </div>
       </div>
     </section>
@@ -176,6 +167,270 @@
           </div>
         </div>
 
+        <!-- 5. TikTok Shop Card -->
+        <!-- THAY LINK TIKTOK SHOP THẬT CỦA BRO VÀO href BÊN DƯỚI -->
+        <a href="https://www.tiktok.com/@vnxlinhvlr" target="_blank" rel="noopener" class="chan-card ttshop-border tilt-card">
+          <div class="chan-icon-wrap ttshop-bg">🛍️</div>
+          <div class="chan-body">
+            <div class="chan-tag">GIAN HÀNG CHÍNH THỨC</div>
+            <h3>TikTok Shop VNxLinh</h3>
+            <p>Giỏ hàng chuẩn gear mình đang dùng bắn rank: chuột nhẹ, phím cơ, pad chuột và phụ kiện setup góc máy.</p>
+          </div>
+          <div class="chan-footer">
+            <span class="btn-chan-action">Mở TikTok Shop →</span>
+          </div>
+        </a>
+
+        <!-- 6. Shopee Affiliate Card -->
+        <a href="#shop-affiliate" class="chan-card shopee-border tilt-card">
+          <div class="chan-icon-wrap shopee-bg">🛒</div>
+          <div class="chan-body">
+            <div class="chan-tag">SHOPEE AFFILIATE</div>
+            <h3>Săn Deal Gear Shopee</h3>
+            <p>Tổng hợp link mua gear chính hãng có bảo hành, giá êm hơn nhờ voucher sàn cho anh em mới build góc chơi game.</p>
+          </div>
+          <div class="chan-footer">
+            <span class="btn-chan-action">Xem Danh Sách Gear ↓</span>
+          </div>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- ========================================================
+         2B. SECTION: GÓC GEAR & AFFILIATE (TIKTOK SHOP + SHOPEE)
+         ======================================================== -->
+    <section id="shop-affiliate" class="content-section reveal-section">
+      <div class="section-head">
+        <span class="sec-subtitle">// TIKTOK SHOP &amp; SHOPEE AFFILIATE</span>
+        <h2 class="sec-title">GÓC GEAR &amp; LINK MUA SẮM CHÍNH HÃNG</h2>
+        <p class="sec-desc">Toàn bộ đồ mình dùng quay clip, leo rank và làm AI đều gom ở đây. Mua qua link không tăng giá — còn hay có mã giảm thêm của sàn.</p>
+      </div>
+
+      <div class="shop-filter-bar">
+        <button class="shop-filter-btn active" onclick="filterShop('all', this)">Tất Cả</button>
+        <button class="shop-filter-btn" onclick="filterShop('gear', this)">Chuột • Phím • Tai Nghe</button>
+        <button class="shop-filter-btn" onclick="filterShop('setup', this)">Màn Hình • Mic • Setup</button>
+      </div>
+
+      <div class="affiliate-grid">
+        <div class="aff-card tilt-card" data-cat="gear">
+          <div class="aff-top">
+            <span class="aff-cat">🖱️ CHUỘT FPS SIÊU NHẸ</span>
+            <span class="aff-badge">Đang Dùng</span>
+          </div>
+          <h3>Chuột Gaming Wireless 4KHz</h3>
+          <div class="aff-spec-row">
+            <span class="aff-spec">49g Siêu Nhẹ</span>
+            <span class="aff-spec">4KHz Polling</span>
+            <span class="aff-price-ref">~900k - 1.5tr</span>
+          </div>
+          <p>Dáng cầm thoải mái cho flick shot, pin trâu, switch nảy rõ không bị double-click khi tap Vandal.</p>
+          <div class="aff-actions">
+            <!-- THAY LINK AFFILIATE THẬT VÀO ĐÂY -->
+            <a href="https://www.tiktok.com/@vnxlinhvlr" target="_blank" rel="noopener" class="btn-aff-tt">TikTok Shop →</a>
+            <a href="https://shopee.vn" target="_blank" rel="noopener" class="btn-aff-sp">Shopee Deal →</a>
+          </div>
+        </div>
+
+        <div class="aff-card tilt-card" data-cat="gear">
+          <div class="aff-top">
+            <span class="aff-cat">⌨️ BÀN PHÍM RAPID TRIGGER</span>
+            <span class="aff-badge">Recommend</span>
+          </div>
+          <h3>Bàn Phím Cơ Hall Effect (HE)</h3>
+          <div class="aff-spec-row">
+            <span class="aff-spec">Rapid Trigger 0.1mm</span>
+            <span class="aff-spec">Layout 65%</span>
+            <span class="aff-price-ref">~1.1tr - 2.2tr</span>
+          </div>
+          <p>Nhả phím là dừng nhân vật ngay để counter-strafe, cực hợp cho anh em bắn Jett/Reyna cần nhịp di chuyển gắt.</p>
+          <div class="aff-actions">
+            <a href="https://www.tiktok.com/@vnxlinhvlr" target="_blank" rel="noopener" class="btn-aff-tt">TikTok Shop →</a>
+            <a href="https://shopee.vn" target="_blank" rel="noopener" class="btn-aff-sp">Shopee Deal →</a>
+          </div>
+        </div>
+
+        <div class="aff-card tilt-card" data-cat="gear">
+          <div class="aff-top">
+            <span class="aff-cat">🎧 IEM / TAI NGHE FPS</span>
+            <span class="aff-badge">Nghe Bước Chân</span>
+          </div>
+          <h3>Tai Nghe In-Ear Nghe Footstep</h3>
+          <div class="aff-spec-row">
+            <span class="aff-spec">Tách Âm Rõ</span>
+            <span class="aff-spec">Đeo Êm Tai</span>
+            <span class="aff-price-ref">~450k - 950k</span>
+          </div>
+          <p>Tách âm tiếng bước chân và tiếng đặt bom rõ ràng, đeo lâu không bị bí tai hay đau đầu như chụp tai nặng.</p>
+          <div class="aff-actions">
+            <a href="https://www.tiktok.com/@vnxlinhvlr" target="_blank" rel="noopener" class="btn-aff-tt">TikTok Shop →</a>
+            <a href="https://shopee.vn" target="_blank" rel="noopener" class="btn-aff-sp">Shopee Deal →</a>
+          </div>
+        </div>
+
+        <div class="aff-card tilt-card" data-cat="setup">
+          <div class="aff-top">
+            <span class="aff-cat">🖥️ MÀN HÌNH THI ĐẤU</span>
+            <span class="aff-badge">240Hz+</span>
+          </div>
+          <h3>Màn Hình Gaming 240Hz Fast IPS</h3>
+          <div class="aff-spec-row">
+            <span class="aff-spec">240Hz / 1ms</span>
+            <span class="aff-spec">Fast IPS</span>
+            <span class="aff-price-ref">~4.5tr - 6.5tr</span>
+          </div>
+          <p>Kéo tâm mượt không bóng ma, màu sắc đủ chuẩn để vừa bắn rank vừa kiểm tra màu video dựng trên CapCut.</p>
+          <div class="aff-actions">
+            <a href="https://www.tiktok.com/@vnxlinhvlr" target="_blank" rel="noopener" class="btn-aff-tt">TikTok Shop →</a>
+            <a href="https://shopee.vn" target="_blank" rel="noopener" class="btn-aff-sp">Shopee Deal →</a>
+          </div>
+        </div>
+
+        <div class="aff-card tilt-card" data-cat="setup">
+          <div class="aff-top">
+            <span class="aff-cat">🎙️ MIC THU ÂM &amp; STREAM</span>
+            <span class="aff-badge">Sạch Tiếng</span>
+          </div>
+          <h3>Micro USB/XLR Lọc Ồn Phòng</h3>
+          <div class="aff-spec-row">
+            <span class="aff-spec">Cardioid</span>
+            <span class="aff-spec">Cắm Là Chạy</span>
+            <span class="aff-price-ref">~700k - 1.4tr</span>
+          </div>
+          <p>Thu giọng call team và lồng tiếng video Shorts trong, hạn chế lọt tiếng gõ phím cơ vào mic.</p>
+          <div class="aff-actions">
+            <a href="https://www.tiktok.com/@vnxlinhvlr" target="_blank" rel="noopener" class="btn-aff-tt">TikTok Shop →</a>
+            <a href="https://shopee.vn" target="_blank" rel="noopener" class="btn-aff-sp">Shopee Deal →</a>
+          </div>
+        </div>
+
+        <div class="aff-card tilt-card" data-cat="setup">
+          <div class="aff-top">
+            <span class="aff-cat">🦾 PAD CHUỘT &amp; ARM MÀN</span>
+            <span class="aff-badge">Tối Ưu Góc Bàn</span>
+          </div>
+          <h3>Lót Chuột Control + Arm Gắn Bàn</h3>
+          <div class="aff-spec-row">
+            <span class="aff-spec">490x420mm</span>
+            <span class="aff-spec">Arm Thủy Lực</span>
+            <span class="aff-price-ref">~350k - 800k</span>
+          </div>
+          <p>Giải phóng mặt bàn rộng để vẩy tâm thấp (low sens) không bị đụng cạnh bàn phím.</p>
+          <div class="aff-actions">
+            <a href="https://www.tiktok.com/@vnxlinhvlr" target="_blank" rel="noopener" class="btn-aff-tt">TikTok Shop →</a>
+            <a href="https://shopee.vn" target="_blank" rel="noopener" class="btn-aff-sp">Shopee Deal →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================
+         2C. SECTION: ĐÓNG GÓI QUY TRÌNH AI CHO NGƯỜI MỚI
+         ======================================================== -->
+    <section id="ai-packs" class="content-section reveal-section" style="display:none !important;">
+      <div class="section-head">
+        <span class="sec-subtitle">// ĐÓNG GÓI THỰC CHIẾN • DỄ LÀM CHO NGƯỜI MỚI</span>
+        <h2 class="sec-title">GÓI QUY TRÌNH AI ĐÓNG GÓI SẴN</h2>
+        <p class="sec-desc">Toàn bộ quy trình mình đã tự tay chạy ra phim, truyện tranh, kênh Shorts và chính trang web này — đóng gói gọn thành file mẫu + prompt từng bước để người mới mở lên là làm theo được ngay.</p>
+      </div>
+
+      <div class="packs-grid">
+        <div class="pack-card tilt-card">
+          <div class="pack-header">
+            <span class="pack-tag">GÓI 01 • PHIM &amp; TRUYỆN AI</span>
+            <span class="pack-level">Người Mới Bắt Đầu</span>
+          </div>
+          <h3>Quy Trình Phim &amp; Truyện AI Giữ Mặt Nhân Vật</h3>
+          <p class="pack-summary">Dành cho bạn muốn làm video kể chuyện hoặc truyện tranh AI mà không bị lỗi mỗi cảnh ra một khuôn mặt khác nhau.</p>
+          <ul class="pack-list">
+            <li>✓ Bộ Prompt tạo Model Sheet 3 góc nhìn khóa mặt &amp; trang phục</li>
+            <li>✓ Công thức Prompt chuyển động thật (né ảnh tĩnh zoom giả)</li>
+            <li>✓ Checklist cắt nhịp 1.5s–3.5s &amp; ghép thoại trên CapCut</li>
+            <li>✓ File mẫu quản lý kịch bản &amp; tiến độ từng tập</li>
+          </ul>
+          <div class="pack-footer">
+            <div class="pack-price">
+              <span class="price-main">199.000đ</span>
+              <span class="price-note">Trọn bộ file + hướng dẫn</span>
+            </div>
+            <a href="checkout.html?pack=pack1" class="btn-pack-buy">Xem &amp; Nhận Gói →</a>
+          </div>
+        </div>
+
+        <div class="pack-card pack-featured tilt-card">
+          <div class="pack-ribbon">PHỔ BIẾN NHẤT</div>
+          <div class="pack-header">
+            <span class="pack-tag">GÓI 02 • KÊNH SHORTS / TIKTOK</span>
+            <span class="pack-level">Creator Mới</span>
+          </div>
+          <h3>Bộ Quy Trình Dựng Kênh TikTok &amp; Shorts Gaming</h3>
+          <p class="pack-summary">Gom toàn bộ cách chọn hook 3 giây đầu, viết caption tự nhiên không sặc mùi AI và tối ưu thẻ tìm kiếm YouTube.</p>
+          <ul class="pack-list">
+            <li>✓ 3 mẫu Hook 3 giây đầu giữ chân người xem (Troll / Clutch / Audio)</li>
+            <li>✓ Bộ luật viết Caption Gen-Z tự nhiên (chống giọng văn AI)</li>
+            <li>✓ Khung Mô tả + 15–20 Tags chuẩn SEO YouTube Shorts</li>
+            <li>✓ Lịch đăng khung giờ vàng &amp; quy trình kiểm duyệt trước khi up</li>
+          </ul>
+          <div class="pack-footer">
+            <div class="pack-price">
+              <span class="price-main">149.000đ</span>
+              <span class="price-note">Áp dụng cho mọi game</span>
+            </div>
+            <a href="checkout.html?pack=pack2" class="btn-pack-buy btn-pack-hot">Xem &amp; Nhận Gói →</a>
+          </div>
+        </div>
+
+        <div class="pack-card tilt-card">
+          <div class="pack-header">
+            <span class="pack-tag">GÓI 03 • COMBO MULTI-AI</span>
+            <span class="pack-level">Từ A → Z</span>
+          </div>
+          <h3>Combo "3 AI + 1 Tầm Nhìn" (Kịch Bản + Video + Web)</h3>
+          <p class="pack-summary">Trọn bộ Gói 01 + Gói 02, cộng thêm cách chia việc giữa các AI để tự build một trang web cá nhân gắn link affiliate như trang này.</p>
+          <ul class="pack-list">
+            <li>✓ Toàn bộ tài nguyên của Gói 01 và Gói 02</li>
+            <li>✓ Khung giao việc cho AI: viết kịch bản, tạo hình, dựng web</li>
+            <li>✓ Bộ file <code>PROGRESS_STATE</code> giúp AI nhớ việc, không làm lại từ đầu</li>
+            <li>✓ Template web Bio + Affiliate + Store HTML/CSS/JS sạch để tự sửa</li>
+          </ul>
+          <div class="pack-footer">
+            <div class="pack-price">
+              <span class="price-main">299.000đ</span>
+              <span class="price-note">Tiết kiệm nhất • Full Stack</span>
+            </div>
+            <a href="checkout.html?pack=pack3" class="btn-pack-buy">Xem &amp; Nhận Gói →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quy trình nhận gói 3 bước + Cam kết hỗ trợ -->
+      <div class="how-it-works-strip">
+        <div class="hiw-step">
+          <span class="hiw-num">01</span>
+          <div>
+            <strong>Chọn Gói &amp; Nhập Gmail</strong>
+            <p>Hệ thống tự tạo mã đơn riêng cho bạn.</p>
+          </div>
+        </div>
+        <div class="hiw-step">
+          <span class="hiw-num">02</span>
+          <div>
+            <strong>Quét Mã VietQR</strong>
+            <p>Đúng số tiền + đúng nội dung mã đơn.</p>
+          </div>
+        </div>
+        <div class="hiw-step">
+          <span class="hiw-num">03</span>
+          <div>
+            <strong>Nhận Link Drive Qua Mail</strong>
+            <p>Kèm hướng dẫn từng bước &amp; hỗ trợ 1-1.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="pack-trust-bar">
+        <span>🛡️ <strong>Cam kết cho người mới:</strong> File mẫu mở lên dùng ngay • Update tài liệu mới miễn phí • Hỗ trợ giải đáp qua Facebook / Discord nếu vướng bước cài đặt.</span>
       </div>
     </section>
 
@@ -471,13 +726,23 @@
 
         <!-- Booking Email Card -->
         <div class="support-card tilt-card" onclick="copyEmail()">
-          <div class="sc-badge booking-badge">HỢP TÁC & BOOKING</div>
-          <h3>Hợp Tác Quảng Cáo / Dự Án</h3>
-          <p>Mọi lời mời hợp tác truyền thông, tài trợ gaming gear hoặc dự án sáng tạo AI vui lòng liên hệ trực tiếp:</p>
+          <div class="sc-badge booking-badge">HỢP TÁC &amp; BOOKING</div>
+          <h3>Hợp Tác Quảng Cáo / Affiliate</h3>
+          <p>Nhận booking review gaming gear, tài trợ gắn giỏ hàng TikTok Shop / Shopee hoặc dự án sáng tạo AI:</p>
           <div class="email-copy-display">
             <span id="contactMail">contact.vnxlinhvlr@gmail.com</span>
             <span class="copy-tag">📋 Copy</span>
           </div>
+        </div>
+
+        <!-- AI Pack Direct Card (Hidden temporarily) -->
+        <div class="support-card tilt-card" style="display:none !important;">
+          <div class="sc-badge pack-badge">ĐẶT GÓI QUY TRÌNH AI</div>
+          <h3>Nhận Bộ Quy Trình &amp; Hỗ Trợ Người Mới</h3>
+          <p>Muốn lấy nhanh bộ file mẫu làm phim AI, xây kênh Shorts hoặc tự dựng web Bio gắn affiliate như trang này?</p>
+          <a href="#ai-packs" class="btn-donate-action">
+            Chọn Gói Quy Trình AI ↑
+          </a>
         </div>
 
       </div>
@@ -543,11 +808,31 @@
 
         <div class="faq-item">
           <button class="faq-question" onclick="toggleFaq(this)">
+            <span>Người mới chưa rành code hay AI có dùng được Gói Quy Trình không?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Được nhé. Toàn bộ gói đều đóng gói theo kiểu mở file lên là có sẵn prompt mẫu, checklist từng bước và cấu trúc thư mục rõ ràng — chỉ cần copy-paste và thay đúng nội dung của bạn.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span>Mua gear qua link TikTok Shop &amp; Shopee Affiliate có đắt hơn không?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Không hề. Giá vẫn giữ nguyên theo shop chính hãng (thậm chí rẻ hơn nếu áp được voucher live/sàn), nhưng mỗi đơn qua link giúp mình có thêm kinh phí duy trì kênh và ra tập phim mới.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
             <span>Khi nào Tập 3 Terra-Radia chính thức ra mắt?</span>
             <span class="faq-icon">+</span>
           </button>
           <div class="faq-answer">
-            <p>Tập 3 mang tên <em>"Ngục Tối Tartarus & Ga Metro 04"</em> hiện đã hoàn thành khâu kịch bản và đang trong giai đoạn render các cú máy cao trào (cảnh Breach điều khiển tàu bọc thép đón Omen và Cypher). Video sẽ được công chiếu sớm nhất trên YouTube Shorts và bản đầy đủ trên kênh!</p>
+            <p>Tập 3 mang tên <em>"Ngục Tối Tartarus &amp; Ga Metro 04"</em> hiện đã xong kịch bản và 5 cảnh đầu, đang hoàn thiện cảnh cuối cùng. Video sẽ lên sớm nhất trên YouTube và TikTok của kênh!</p>
           </div>
         </div>
       </div>
@@ -605,7 +890,7 @@
           <div style="padding: 20px; flex: 1; display: flex; flex-direction: column; justify-content: space-between;">
             <div>
               <div style="font-size: 12px; color: var(--accent-cyan); font-weight: 700; margin-bottom: 6px;">TẬP 01 • SỰ KIỆN KHỞI NGUYÊN</div>
-              <h3 style="font-size: 18px; margin-bottom: 10px; color: #fff;">Bóng Ma Của Bảy Quả Spike</h3>
+              <h3 style="font-size: 18px; margin-bottom: 10px; color: var(--p-ink);">Bóng Ma Của Bảy Quả Spike</h3>
               <p style="font-size: 13px; color: var(--text-sub); line-height: 1.6; margin-bottom: 16px;">Vụ nổ Radianite đầu tiên xé toạc ranh giới thực tại. Omen thức tỉnh giữa đống đổ nát của hoang mạc Bind và cuộc chạm trán định mệnh với biệt đội Valorant Protocol.</p>
             </div>
             <div style="display: flex; gap: 10px; flex-wrap: wrap;">
@@ -625,7 +910,7 @@
           <div style="padding: 20px; flex: 1; display: flex; flex-direction: column; justify-content: space-between;">
             <div>
               <div style="font-size: 12px; color: var(--accent-yellow); font-weight: 700; margin-bottom: 6px;">TẬP 02 • ĐẠI THẢM HỌA K-PRIME</div>
-              <h3 style="font-size: 18px; margin-bottom: 10px; color: #fff;">Mặt Biển Rỗng & Sóng Thần 10.000 Mét</h3>
+              <h3 style="font-size: 18px; margin-bottom: 10px; color: var(--p-ink);">Mặt Biển Rỗng & Sóng Thần 10.000 Mét</h3>
               <p style="font-size: 13px; color: var(--text-sub); line-height: 1.6; margin-bottom: 16px;">Vết rách không gian tại Canopy Sanctuary khiến đại dương sụt lún, bức tường nước vạn mét đổ ập vào pháo đài ngầm. Cảnh tượng hoành tráng tái hiện sự áp đảo của năng lượng Radianite.</p>
             </div>
             <div style="display: flex; gap: 10px; flex-wrap: wrap;">
@@ -649,7 +934,7 @@
           <div style="padding: 20px; flex: 1; display: flex; flex-direction: column; justify-content: space-between;">
             <div>
               <div style="font-size: 12px; color: var(--accent-red); font-weight: 700; margin-bottom: 6px;">TẬP 03 • ĐỘT KÍCH NGỤC TỐI (#031 - #040)</div>
-              <h3 style="font-size: 18px; margin-bottom: 10px; color: #fff;">Cú Đấm Chấn Động Của Breach</h3>
+              <h3 style="font-size: 18px; margin-bottom: 10px; color: var(--p-ink);">Cú Đấm Chấn Động Của Breach</h3>
               <p style="font-size: 13px; color: var(--text-sub); line-height: 1.6; margin-bottom: 16px;">Omen và Cypher thâm nhập Ga ngầm Metro 04, kích hoạt tín hiệu khẩn cấp để Breach dùng cánh tay cơ khí Rolling Thunder phá vỡ tầng cửa thép kiên cố nhất Tartarus.</p>
             </div>
             <div>
@@ -671,7 +956,7 @@
         <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; flex-wrap: wrap; gap: 10px;">
           <div>
             <span style="font-size: 12px; color: var(--accent-cyan); font-weight: 800; text-transform: uppercase;">LỘ TRÌNH ĐIỆN ẢNH CHI TIẾT</span>
-            <h3 style="font-size: 18px; color: #fff; margin-top: 4px;">🦴 KHUNG XƯƠNG 10 CHƯƠNG — MÙA 1 (8 HỒI • 32 TRUNG SỰ KIỆN • 137 TIỂU SỰ KIỆN)</h3>
+            <h3 style="font-size: 18px; color: var(--p-ink); margin-top: 4px;">🦴 KHUNG XƯƠNG 10 CHƯƠNG — MÙA 1 (8 HỒI • 32 TRUNG SỰ KIỆN • 137 TIỂU SỰ KIỆN)</h3>
           </div>
           <span style="background: rgba(0, 242, 254, 0.15); color: var(--accent-cyan); padding: 4px 12px; border-radius: 20px; font-size: 12px; font-weight: 700; border: 1px solid rgba(0, 242, 254, 0.3);">VẬN HÀNH BỞI VNXLINH VLR</span>
         </div>
@@ -689,21 +974,21 @@
           <tbody>
             <tr style="border-bottom: 1px solid rgba(255,255,255,0.05);">
               <td style="padding: 12px 8px; font-weight: 700; color: var(--accent-cyan);">CHƯƠNG 01</td>
-              <td style="padding: 12px 8px; font-weight: 600; color: #fff;">Bóng Ma Của Bảy Quả Spike</td>
+              <td style="padding: 12px 8px; font-weight: 600; color: var(--p-ink);">Bóng Ma Của Bảy Quả Spike</td>
               <td style="padding: 12px 8px; color: var(--text-sub);">#001 - #009</td>
               <td style="padding: 12px 8px; color: var(--text-sub);">Bind • Hoang Mạc Morocco</td>
               <td style="padding: 12px 8px;"><span style="background: rgba(0,230,118,0.15); color: #00e676; padding: 4px 10px; border-radius: 20px; font-weight: 700; font-size: 11px;">ĐÃ XUẤT BẢN 100%</span></td>
             </tr>
             <tr style="border-bottom: 1px solid rgba(255,255,255,0.05);">
               <td style="padding: 12px 8px; font-weight: 700; color: var(--accent-cyan);">CHƯƠNG 02</td>
-              <td style="padding: 12px 8px; font-weight: 600; color: #fff;">Mặt Biển Rỗng & Sóng Thần 10.000 Mét</td>
+              <td style="padding: 12px 8px; font-weight: 600; color: var(--p-ink);">Mặt Biển Rỗng & Sóng Thần 10.000 Mét</td>
               <td style="padding: 12px 8px; color: var(--text-sub);">#010 - #030</td>
               <td style="padding: 12px 8px; color: var(--text-sub);">Bí Cảnh Biển Canopy Sanctuary</td>
               <td style="padding: 12px 8px;"><span style="background: rgba(0,230,118,0.15); color: #00e676; padding: 4px 10px; border-radius: 20px; font-weight: 700; font-size: 11px;">ĐÃ XUẤT BẢN 100%</span></td>
             </tr>
             <tr style="border-bottom: 1px solid rgba(255,255,255,0.05);">
               <td style="padding: 12px 8px; font-weight: 700; color: var(--accent-yellow);">CHƯƠNG 03</td>
-              <td style="padding: 12px 8px; font-weight: 600; color: #fff;">Đột Kích Ga Ngầm Metro 04 & Ngục Tartarus</td>
+              <td style="padding: 12px 8px; font-weight: 600; color: var(--p-ink);">Đột Kích Ga Ngầm Metro 04 & Ngục Tartarus</td>
               <td style="padding: 12px 8px; color: var(--text-sub);">#031 - #040</td>
               <td style="padding: 12px 8px; color: var(--text-sub);">Ga Ngầm Metro 04 • Tartarus</td>
               <td style="padding: 12px 8px;"><span style="background: rgba(255,230,0,0.15); color: var(--accent-yellow); padding: 4px 10px; border-radius: 20px; font-weight: 700; font-size: 11px;">ĐANG SẢN XUẤT 60%</span></td>
@@ -745,7 +1030,7 @@
             </tr>
             <tr>
               <td style="padding: 12px 8px; font-weight: 700; color: var(--accent-red);">CHƯƠNG 09 - 10</td>
-              <td style="padding: 12px 8px; font-weight: 600; color: #fff;">Đại Chiến 7 Quả Spike • Phán Quyết Terra</td>
+              <td style="padding: 12px 8px; font-weight: 600; color: var(--p-ink);">Đại Chiến 7 Quả Spike • Phán Quyết Terra</td>
               <td style="padding: 12px 8px; color: var(--text-sub);">#121 - #137</td>
               <td style="padding: 12px 8px; color: var(--text-sub);">Tâm Chấn Thảm Họa Toàn Cầu</td>
               <td style="padding: 12px 8px;"><span style="background: rgba(255,70,85,0.15); color: var(--accent-red); padding: 4px 10px; border-radius: 20px; font-weight: 700; font-size: 11px;">HỒI KẾT ĐỈNH CAO</span></td>
@@ -976,7 +1261,7 @@
         <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
           <div>
             <span style="font-size: 11px; color: var(--accent-cyan); font-weight: 800; letter-spacing: 1px;">TERRA-RADIA MACRO ATLAS</span>
-            <h3 style="font-size: 18px; color: #fff; margin-top: 4px;">Đại Bản Đồ Gốc Siêu Hành Tinh (Gấp 3 Lần Trái Đất)</h3>
+            <h3 style="font-size: 18px; color: var(--p-ink); margin-top: 4px;">Đại Bản Đồ Gốc Siêu Hành Tinh (Gấp 3 Lần Trái Đất)</h3>
           </div>
           <span style="background: rgba(255, 70, 85, 0.15); color: var(--accent-red); padding: 4px 12px; border-radius: 20px; font-size: 12px; font-weight: 700; border: 1px solid rgba(255, 70, 85, 0.3);">10 SIÊU ĐÔ THỊ • 12 BÍ CẢNH • 3 CẤM ĐỊA</span>
         </div>
@@ -1211,13 +1496,15 @@
         </div>
         <div class="footer-links-list">
           <a href="#hero">Về Đầu Trang ↑</a>
+          <a href="#shop-affiliate">TikTok Shop &amp; Shopee</a>
+          <a href="#ai-packs" style="display:none !important;">Gói Quy Trình AI</a>
           <a href="https://youtube.com/@vnxlinhvlr" target="_blank" rel="noopener">YouTube</a>
           <a href="https://tiktok.com/@vnxlinhvlr" target="_blank" rel="noopener">TikTok</a>
           <a href="https://streamlabs.com/vnxlinhvlr/tip" target="_blank" rel="noopener">Donate</a>
         </div>
       </div>
       <div class="footer-bottom">
-        <p>© 2026 <strong>VNxLinh VLR</strong>. All rights reserved. Sẵn sàng phát hành trên Google Firebase Hosting.</p>
+        <p>© 2026 <strong>VNxLinh VLR</strong>. Gaming Creator • Gear Affiliate • AI Workflow Store.</p>
       </div>
     </footer>
 
@@ -1258,6 +1545,7 @@
   <!-- TOAST NOTIFICATION -->
   <div id="toast" class="toast">✓ Đã sao chép vào bộ nhớ tạm!</div>
 
+  <script src="config.js"></script>
   <script src="script.js"></script>
 </body>
 </html>

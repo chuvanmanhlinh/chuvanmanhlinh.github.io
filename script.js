@@ -1098,3 +1098,13 @@ function askCypher(topic) {
     }
   }, speed);
 }
+
+// 3. SHOP AFFILIATE FILTER
+function filterShop(category, btn) {
+  document.querySelectorAll('.shop-filter-btn').forEach(b => b.classList.remove('active'));
+  if (btn) btn.classList.add('active');
+  document.querySelectorAll('.aff-card').forEach(card => {
+    const match = category === 'all' || card.dataset.cat === category;
+    card.classList.toggle('is-hidden', !match);
+  });
+}

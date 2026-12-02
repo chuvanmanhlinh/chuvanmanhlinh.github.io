@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thanh Toán Gói Quy Trình AI — VNxLinh VLR</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="checkout-body">
+
+  <header class="checkout-topbar">
+    <div class="checkout-topbar-inner">
+      <a href="index.html#ai-packs" class="co-back-link">← Quay lại trang chủ</a>
+      <a href="index.html" class="nav-logo">
+        <span class="logo-box">VLR</span>
+        <span class="logo-name">VNxLinh <span class="red-text">VLR</span></span>
+      </a>
+      <span class="co-secure-badge">🔒 Napas VietQR 24/7</span>
+    </div>
+  </header>
+
+  <main class="checkout-main">
+    <!-- Thanh chọn nhanh gói -->
+    <div class="co-pack-switcher" id="coPackSwitcher">
+      <a href="checkout.html?pack=pack1" class="co-switch-pill" data-pack="pack1">Gói 01 • Phim AI (199k)</a>
+      <a href="checkout.html?pack=pack2" class="co-switch-pill" data-pack="pack2">Gói 02 • Shorts Gaming (149k)</a>
+      <a href="checkout.html?pack=pack3" class="co-switch-pill" data-pack="pack3">Gói 03 • Combo Full (299k)</a>
+    </div>
+
+    <div class="checkout-grid">
+      <!-- CỘT TRÁI: TÓM TẮT SẢN PHẨM & THÔNG TIN NHẬN FILE -->
+      <section class="co-card co-left">
+        <div class="co-card-head">
+          <span class="pack-tag" id="coPackTag">GÓI QUY TRÌNH AI</span>
+          <span class="aff-badge">Giao Qua Gmail / Drive</span>
+        </div>
+        <h1 class="co-title" id="coPackTitle">Đang tải thông tin gói...</h1>
+        <p class="co-desc" id="coPackDesc"></p>
+
+        <div class="co-price-box">
+          <span>Tổng thanh toán</span>
+          <strong id="coPackPrice">199.000đ</strong>
+        </div>
+
+        <div class="co-includes">
+          <h3>Bạn sẽ nhận được gì trong gói này?</h3>
+          <ul id="coPackFeatures" class="pack-list"></ul>
+        </div>
+
+        <div class="co-form-section">
+          <h3>Thông tin nhận link Google Drive</h3>
+          <label class="cf-label" for="coEmail">Email (Gmail) nhận tài liệu <span class="red-text">*</span></label>
+          <input type="email" id="coEmail" class="cf-input" placeholder="ten-cua-ban@gmail.com" required>
+
+          <label class="cf-label" for="coZalo">Số Zalo / SĐT (hỗ trợ cài đặt nếu vướng)</label>
+          <input type="text" id="coZalo" class="cf-input" placeholder="09xx xxx xxx">
+
+          <label class="cf-label" for="coNote">Ghi chú (tùy chọn)</label>
+          <input type="text" id="coNote" class="cf-input" placeholder="VD: Mình dùng máy cấu hình cơ bản...">
+        </div>
+
+        <div class="co-trust-list">
+          <div>✓ Tự động lưu đơn &amp; gửi link Google Drive qua Gmail</div>
+          <div>✓ Update prompt &amp; quy trình mới miễn phí trọn đời</div>
+          <div>✓ Hỗ trợ 1-1 qua Facebook / Discord cho người mới</div>
+        </div>
+      </section>
+
+      <!-- CỘT PHẢI: CỔNG THANH TOÁN VIETQR -->
+      <section class="co-card co-right">
+        <div id="coPaymentView">
+          <div class="co-pay-status">
+            <span class="co-pulse-dot"></span>
+            <span>Đang chờ chuyển khoản</span>
+            <span class="co-timer" id="coTimer">15:00</span>
+          </div>
+
+          <div class="co-qr-wrap">
+            <img id="coQrImg" src="" alt="Mã VietQR thanh toán" class="co-qr-img" style="display:none;">
+            <div id="coQrPlaceholder" class="vietqr-placeholder">
+              ⚠️ Chưa điền <code>bank.accountNo</code> trong <code>config.js</code>.<br>
+              Điền STK thật để tự động hiện mã QR Napas chuẩn số tiền.
+            </div>
+            <p class="co-qr-hint">Mở App Ngân Hàng bất kỳ hoặc MoMo / ZaloPay để quét mã</p>
+          </div>
+
+          <!-- Bảng thông tin chuyển khoản Copy-Paste nhanh cho người dùng cùng điện thoại -->
+          <div class="co-bank-details">
+            <div class="co-detail-row">
+              <span>Ngân hàng</span>
+              <strong id="coBankName">MB Bank</strong>
+            </div>
+            <div class="co-detail-row">
+              <span>Số tài khoản</span>
+              <div class="co-copy-val">
+                <strong id="coAccountNo">Chưa cấu hình</strong>
+                <button type="button" id="coCopyAccBtn" class="co-mini-copy" onclick="copyField('coAccountNo', 'Số tài khoản')">Copy</button>
+              </div>
+            </div>
+            <div class="co-detail-row">
+              <span>Chủ tài khoản</span>
+              <strong id="coAccountName">VNXLINH VLR</strong>
+            </div>
+            <div class="co-detail-row">
+              <span>Số tiền chính xác</span>
+              <div class="co-copy-val">
+                <strong id="coAmountText" class="co-gold">199.000đ</strong>
+                <button type="button" class="co-mini-copy" onclick="copyAmountRaw()">Copy</button>
+              </div>
+            </div>
+            <div class="co-detail-row co-memo-row">
+              <span>Nội dung CK (bắt buộc)</span>
+              <div class="co-copy-val">
+                <strong id="coOrderCode" class="co-cyan">VLR10000</strong>
+                <button type="button" class="co-mini-copy" onclick="copyField('coOrderCode', 'Nội dung chuyển khoản')">Copy</button>
+              </div>
+            </div>
+          </div>
+
+          <button type="button" id="coRefreshQrBtn" class="co-refresh-btn" style="display:none;" onclick="refreshCheckoutSession()">
+            ↻ Phiên QR hết hạn — Tạo mã đơn mới
+          </button>
+
+          <button type="button" id="coSubmitBtn" class="btn-pack-buy btn-pack-hot co-submit-btn" onclick="submitCheckoutOrder()">
+            ✓ Tôi Đã Chuyển Khoản — Gửi Đơn Nhận Link
+          </button>
+
+          <p class="co-banks-foot">Hỗ trợ 40+ ngân hàng Việt Nam chuẩn Napas 247 • Không mất phí giao dịch</p>
+        </div>
+
+        <!-- TRẠNG THÁI THÀNH CÔNG SAU KHI XÁC NHẬN -->
+        <div id="coSuccessView" class="co-success-view" style="display:none;">
+          <div class="co-success-icon">✓</div>
+          <h2>Đã Ghi Nhận Đơn Hàng!</h2>
+          <p class="co-success-sub">Mã đơn: <strong id="coSuccessCode" class="co-cyan"></strong></p>
+          <div class="pm-status-banner" id="coSuccessMsg"></div>
+          <div class="co-success-actions">
+            <a id="coSuccessFbBtn" href="https://facebook.com/vnxlinhvlr" target="_blank" rel="noopener" class="btn-pack-buy btn-pack-hot">Nhắn Facebook Xác Nhận Nhanh →</a>
+            <button type="button" class="btn-aff-sp" onclick="resetCheckoutOrder()">Tạo Đơn Hàng Mới</button>
+            <a href="index.html" class="btn-aff-tt">← Quay Về Trang Chủ</a>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <div id="toast" class="toast">✓ Đã sao chép!</div>
+
+  <script src="config.js"></script>
+  <script src="checkout.js"></script>
+</body>
+</html>
