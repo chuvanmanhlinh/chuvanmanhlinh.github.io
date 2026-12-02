@@ -809,6 +809,9 @@ body {
 }
 
 .video-card {
+  display: block;
+  text-decoration: none;
+  color: inherit;
   background: var(--bg-surface);
   border: 1px solid var(--border-glass);
   border-radius: 16px;
@@ -828,6 +831,78 @@ body {
   align-items: center;
   justify-content: center;
   background-size: cover;
+  overflow: hidden;
+}
+
+.v-thumb-real {
+  height: 210px;
+  background: #0f172a;
+}
+
+.v-thumb-real img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.35s ease;
+}
+
+.video-card:hover .v-thumb-real img {
+  transform: scale(1.04);
+}
+
+.v-thumb-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(10, 14, 23, 0.35) 0%, rgba(10, 14, 23, 0.18) 50%, rgba(10, 14, 23, 0.55) 100%);
+  pointer-events: none;
+}
+
+.v-thumb .v-tag,
+.v-thumb .v-play-btn {
+  position: relative;
+  z-index: 2;
+}
+
+.v-thumb .v-tag {
+  position: absolute;
+}
+
+.sched-live-note {
+  margin-top: 22px;
+  padding: 18px 22px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(15, 23, 42, 0.09);
+  box-shadow: 0 6px 24px rgba(15, 23, 42, 0.05);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px 20px;
+}
+
+.sched-live-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  color: #dc2626;
+  background: rgba(239, 68, 68, 0.08);
+  border: 1px solid rgba(239, 68, 68, 0.22);
+  padding: 6px 12px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.sched-live-text {
+  flex: 1 1 320px;
+  font-size: 14px;
+  line-height: 1.55;
+  color: #334155;
 }
 
 .thumb-clutch { background: linear-gradient(135deg, #1f2937, #0f172a); }
