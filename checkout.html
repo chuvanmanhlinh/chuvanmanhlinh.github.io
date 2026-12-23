@@ -25,7 +25,7 @@
     </div>
   </header>
 
-  <main class="checkout-main">
+  <main class="checkout-main"><p id="coLegacyNote" hidden style="grid-column:1/-1;background:#fff5d8;color:#352a14;border:1px solid #957520;padding:14px 18px;line-height:1.5"><strong>Chưa mở thanh toán tự động.</strong> Đây là biểu mẫu cũ. Vui lòng <a href="https://www.facebook.com/thinhlang.vlr?locale=vi_VN" style="color:inherit;text-decoration:underline">liên hệ Thình Lăng</a> để xác nhận tình trạng gói trước khi đặt hoặc chuyển tiền. Có mã đơn không có nghĩa là đã thanh toán.</p>
     <!-- Thanh chọn nhanh gói -->
     <div class="co-pack-switcher" id="coPackSwitcher">
       <a href="checkout.html?pack=pack1" class="co-switch-pill" data-pack="pack1">Gói 01 • Phim AI (199k)</a>
@@ -152,7 +152,7 @@
 
   <div id="toast" class="toast">✓ Đã sao chép!</div>
 
-  <script src="config.js"></script>
+  <script src="config.js"></script><script>(()=>{const c=window.VNXLINH_CONFIG||{};if(!c.bank?.accountNo||!c.appsScriptUrl)document.getElementById("coLegacyNote").hidden=false})();</script>
   <script src="checkout.js"></script>
 </body>
 </html>
