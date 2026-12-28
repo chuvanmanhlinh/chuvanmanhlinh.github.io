@@ -2,8 +2,50 @@
 <html lang="vi">
 <head>
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="favicon.png">
 <title>TẬP 2: MẶT BIỂN RỖNG & BỨC TƯỜNG NƯỚC 10 KILÔMÉT — BẢN TRUYỆN TRANH ĐIỆN ẢNH</title>
 <style>
+    .comic-topbar {
+        max-width: 1280px;
+        margin: 0 auto 20px auto;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+    .comic-back {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 10px 16px;
+        border-radius: 8px;
+        background: #ffce26;
+        color: #14163a;
+        font-weight: 700;
+        text-decoration: none;
+        font-size: 15px;
+    }
+    .comic-back:hover { background: #ffe47a; }
+    .comic-footer-nav {
+        max-width: 1280px;
+        margin: 36px auto 12px auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 12px;
+        padding-top: 20px;
+        border-top: 1px solid #334155;
+    }
+    @media (max-width: 680px) {
+        body { padding: 14px !important; }
+        .header-box { padding: 18px !important; }
+        h1 { font-size: 21px !important; }
+        .panel-header { flex-direction: column; align-items: flex-start !important; gap: 4px; padding: 10px 14px !important; }
+        .act-banner { font-size: 16px !important; padding: 12px 14px !important; }
+    }
     body {
         background: #07090e;
         color: #e8edf5;
@@ -122,7 +164,11 @@
     }
 </style>
 </head>
-<body>
+<body id="top">
+    <nav class="comic-topbar" aria-label="Điều hướng truyện">
+        <a class="comic-back" href="./#terra">← Về trang chủ Thình Lăng</a>
+        <span style="color:#94a3b8;font-size:14px">Xưởng phim Terra-Radia · Tập 02</span>
+    </nav>
     <div class="header-box">
         <h1>🎬 VALORANT TẬP 2 (CHƯƠNG 2): MẶT BIỂN RỖNG & BỨC TƯỜNG NƯỚC 10 KILÔMÉT</h1>
         <div class="sub-info">
@@ -590,5 +636,9 @@
         </div>
         
     </div>
+    <footer class="comic-footer-nav">
+        <a class="comic-back" href="./#terra">← Về trang chủ Thình Lăng</a>
+        <a class="comic-back" href="#top" style="background:#1e293b;color:#f8fafc;border:1px solid #475569">Lên đầu trang ↑</a>
+    </footer>
 </body>
 </html>
